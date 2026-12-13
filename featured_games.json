@@ -3,21 +3,18 @@
     "title": "Mario Kart 7 (CTGP-7)",
     "description": "CTGP-7 — масштабний мод для Mario Kart 7 на Nintendo 3DS із повною українською локалізацією тексту та текстур! Відкрийте для себе абсолютно новий досвід: сотні унікальних і класичних трас, нових персонажів, розширені налаштування та стабільний онлайн для перегонів із величезною спільнотою по всьому світу.",
     "image_url": "images/games/ctgp7.png",
-    "tg_link": "https://telegram.me/n3ds_ua/20/3171",
-    "slug": "mario-kart-7-ctgp-7"
+    "tg_link": "https://telegram.me/n3ds_ua/20/3171"
   },
   {
     "title": "Resident Evil: Revelations",
     "description": "Resident Evil: Revelations для Nintendo 3DS із повною українською локалізацією тексту та текстур! Розкрийте змову світового масштабу на борту покинутого круїзного лайнера «Королева Зенобія». Разом із Джилл Валентайн та Крісом Редфілдом зупиніть розповсюдження смертоносного вірусу Т-Безодня. Чи вистачить вам набоїв та сміливості пережити цей напружений survival horror на екрані вашої консолі?",
     "image_url": "images/games/resident.png",
-    "tg_link": "https://gameshelf.com.ua/3ds/resident-evil-revelations/",
-    "slug": "resident-evil-revelations"
+    "tg_link": "https://gameshelf.com.ua/3ds/resident-evil-revelations/"
   },
   {
     "title": "The Legend of Zelda: Ocarina of Time 3D",
     "description": "The Legend of Zelda: Ocarina of Time 3D — оновлена версія культової пригодницької гри, яка відтепер доступна з повною українською локалізацією тексту та текстур! Юний Лінк вирушає в епічну подорож королівством Гайрул, щоб зупинити лихого короля Ґенондорфа. За допомогою магічної Окарини Часу герой мандрує крізь роки, розв’язує складні головоломки у підземеллях, пробуджує Мудреців, рятує принцесу Зельду і захищає могутній Трифорс від потрапляння у темні руки.",
     "image_url": "images/games/ZeldaOcarinaOfTime3D.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/legend-of-zelda-ocarina/",
-    "slug": "the-legend-of-zelda-ocarina-of-time-3d"
+    "tg_link": "https://gameshelf.com.ua/3ds/legend-of-zelda-ocarina/"
   }
 ]

@@ -109,10 +109,8 @@ async function loadContent() {
             
             cachedGames = games.map((game, index) => `
                 <div class="card">
-                    ${game.image_url ? (game.slug
-                        ? `<a href="games/${game.slug}.html" aria-label="Про гру ${game.title} українською"><img src="${game.image_url}" alt="${game.title} — обкладинка гри українською" class="game-img" loading="${index < 3 ? 'eager' : 'lazy'}" decoding="async"></a>`
-                        : `<img src="${game.image_url}" alt="${game.title} — обкладинка гри українською" class="game-img" loading="${index < 3 ? 'eager' : 'lazy'}" decoding="async">`) : ''}
-                    <h3>${game.slug ? `<a href="games/${game.slug}.html">${game.title}</a>` : game.title}</h3>
+                    ${game.image_url ? `<img src="${game.image_url}" alt="${game.title} — обкладинка гри українською" class="game-img" loading="${index < 3 ? 'eager' : 'lazy'}" decoding="async">` : ''}
+                    <h3>${game.title}</h3>
                     <p>${game.description}</p>
                     <a href="${game.tg_link}" target="_blank" rel="noopener" aria-label="Завантажити ${game.title} українською" class="btn btn-primary external-link">Завантажити</a>
                 </div>
