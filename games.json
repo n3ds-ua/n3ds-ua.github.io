@@ -3,432 +3,504 @@
     "title": "The Legend of Zelda: Ocarina of Time 3D",
     "description": "The Legend of Zelda: Ocarina of Time 3D — оновлена версія культової пригодницької гри, яка відтепер доступна з повною українською локалізацією тексту та текстур! Юний Лінк вирушає в епічну подорож королівством Гайрул, щоб зупинити лихого короля Ґенондорфа. За допомогою магічної Окарини Часу герой мандрує крізь роки, розв’язує складні головоломки у підземеллях, пробуджує Мудреців, рятує принцесу Зельду і захищає могутній Трифорс від потрапляння у темні руки.",
     "image_url": "images/games/ZeldaOcarinaOfTime3D.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/legend-of-zelda-ocarina/"
+    "tg_link": "https://gameshelf.com.ua/3ds/legend-of-zelda-ocarina/",
+    "slug": "the-legend-of-zelda-ocarina-of-time-3d"
   },
   {
     "title": "Mario Kart 7",
     "description": "Знакова гоночна аркада відтепер доступна з повною українською локалізацією. Обирайте улюблених персонажів, індивідуально налаштовуйте свій карт та змагайтеся на десятках яскравих трас на землі, під водою і навіть у повітрі. Насолоджуйтесь динамічними заїздами, використовуйте класичні предмети для перемоги та кидайте виклик друзям у багатокористувацькому режимі з текстом повністю рідною мовою.",
     "image_url": "images/games/mariokart7.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/mario-kart-7/"
+    "tg_link": "https://gameshelf.com.ua/3ds/mario-kart-7/",
+    "slug": "mario-kart-7"
   },
   {
     "title": "Mario Kart 7 (CTGP-7)",
     "description": "CTGP-7 — масштабний мод для Mario Kart 7 на Nintendo 3DS із повною українською локалізацією тексту та текстур! Відкрийте для себе абсолютно новий досвід: сотні унікальних і класичних трас, нових персонажів, розширені налаштування та стабільний онлайн для перегонів із величезною спільнотою по всьому світу.",
     "image_url": "images/games/ctgp7.png",
-    "tg_link": "https://telegram.me/n3ds_ua/20/3171"
+    "tg_link": "https://telegram.me/n3ds_ua/20/3171",
+    "slug": "mario-kart-7-ctgp-7"
   },
   {
     "title": "The Legend of Zelda: A Link Between Worlds",
     "description": "The Legend of Zelda: A Link Between Worlds — пригодницька екшн-гра для Nintendo 3DS, яка є прямим ідейним спадкоємцем культової A Link to the Past і відтепер доступна з повною українською локалізацією! Лінк подорожує величним Гайрулом та його похмурим паралельним відображенням Лорулом, а ще отримує унікальну здібність перетворюватися на двовимірний малюнок і переміщатися прямо по стінах. Вирішуйте просторові головоломки, досліджуйте підземелля та самостійно обирайте порядок проходження, орендуючи або купуючи спорядження у загадкового Равіо.",
     "image_url": "images/games/ZeldaALinkBetweenWorlds.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/the-legend-of-zelda-a-link-between-worlds/"
+    "tg_link": "https://gameshelf.com.ua/3ds/the-legend-of-zelda-a-link-between-worlds/",
+    "slug": "the-legend-of-zelda-a-link-between-worlds"
   },
   {
     "title": "Persona Q2: New Cinema Labyrinth",
     "description": "Persona Q2: New Cinema Labyrinth — масштабна японська рольова гра в жанрі dungeon crawler для Nintendo 3DS, яка об’єднує героїв Persona 3, Persona 4 та Persona 5 і відтепер доступна з українською локалізацією! Примарні крадії сердець опиняються замкненими в таємничому кінотеатрі та потрапляють усередину світів різних фільмів. Разом із командами Persona 3 і Persona 4 вони досліджуватимуть лабіринти від першої особи в дусі Etrian Odyssey, малюватимуть карти на сенсорному екрані та зберуть активний загін із п’яти бійців серед понад 26 персонажів.",
     "image_url": "images/games/PersonaQ2NewCinemaLabyrinth.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/persona-q2-new-cinema-labyrinth/"
+    "tg_link": "https://gameshelf.com.ua/3ds/persona-q2-new-cinema-labyrinth/",
+    "slug": "persona-q2-new-cinema-labyrinth"
   },
   {
     "title": "High School DxD",
     "description": "High School DxD — захоплива суміш візуальної новели та покрокової рольової гри для Nintendo 3DS за однойменним аніме, яка відтепер доступна з повною українською локалізацією та озвучкою! У ролі старшокласника Іссея Хьодо, який після фатального першого побачення несподівано стає демоном, ви приєднаєтесь до клубу окультних досліджень під керівництвом чарівної Ріас Ґреморі. Розвивайте стосунки з героїнями, виконуйте демонічні контракти та беріть участь у динамічних битвах у містичному світі демонів і полеглих ангелів.",
     "image_url": "images/games/HighSchoolDxD.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/high-school-dxd/"
+    "tg_link": "https://gameshelf.com.ua/3ds/high-school-dxd/",
+    "slug": "high-school-dxd"
   },
   {
     "title": "Metroid: Samus Returns",
     "description": "Metroid: Samus Returns — захопливий науково-фантастичний екшн-платформер у жанрі метроїдванії для Nintendo 3DS, який є повним переосмисленням класичної Metroid II і відтепер доступний з українською локалізацією! Легендарна мисливиця за головами Самус Аран вирушає на ворожу планету SR388 із критично важливою місією — повністю знищити небезпечний іншопланетний вид Метроїдів. Досліджуйте заплутані підземні лабіринти, знаходьте артефакти для покращення костюма та використовуйте нові прийоми ближнього бою, щоб вижити в незвіданих глибинах.",
     "image_url": "images/games/MetroidSamusReturns.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/metroid-samus-returns/"
+    "tg_link": "https://gameshelf.com.ua/3ds/metroid-samus-returns/",
+    "slug": "metroid-samus-returns"
   },
   {
     "title": "Paper Mario: Sticker Star",
     "description": "Paper Mario: Sticker Star — яскрава пригодницька рольова гра для Nintendo 3DS, яка відтепер доступна з українською локалізацією! Уся подорож паперового водопровідника відбувається у світі, повністю зібраному з паперу та картону, де головною зброєю стають наліпки. Разом із помічницею Кірсті вам доведеться повернути розкидані Грибним Королівством Королівські стікери, викрадені Боузером. Досліджуйте барвисті рівні, збирайте колекцію наліпок, використовуйте їх у веселих покрокових боях і «вклеюйте» предмети прямо в оточення, щоб відкривати нові шляхи.",
     "image_url": "images/games/PaperMarioStickerStar.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/paper-mario-sticker-star/"
+    "tg_link": "https://gameshelf.com.ua/3ds/paper-mario-sticker-star/",
+    "slug": "paper-mario-sticker-star"
   },
   {
     "title": "Козаки: Один у полі воїн (3DS)",
     "description": "Козаки: Один у полі воїн — динамічний homebrew-сурвайвер за мотивами легендарної серії «Козаки», який відтепер доступний українською мовою на Nintendo 3DS! Це фанатська данина класичній стратегії «Козаки: Європейські війни» у форматі напружених сутичок із нескінченними хвилями ворогів. Головна особливість порту — повна відсутність компромісів: кількість ворогів на екрані залишилася незмінною, без жодного урізання під портативне залізо. Витримуйте шалений натиск і доведіть, що навіть один у полі — справжній воїн!",
     "image_url": "images/games/CossacksSurvivors.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/cossacks-survivors/"
+    "tg_link": "https://gameshelf.com.ua/3ds/cossacks-survivors/",
+    "slug": "kozaky-odyn-u-poli-voin-3ds"
   },
   {
     "title": "The Legend of Zelda: Majora's Mask 3D",
     "description": "The Legend of Zelda: Majora's Mask 3D — оновлений ремейк однієї з найпохмуріших пригодницьких ігор серії, який відтепер доступний з українською локалізацією! Події розгортаються у світі Терміна, на який уже за три дні має впасти моторошний Місяць. Лінк потрапляє в триденний часовий цикл і за допомогою «Пісні Часу» перемотує його, зберігаючи спорядження, маски та прогрес. Використовуйте маски перевтілення — Деку, Горона й Зори, долайте підземелля та допомагайте жителям Годинникового міста, щоб не допустити катастрофи.",
     "image_url": "images/games/ZeldaMajorasMask3D.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/the-legend-of-zelda-majoras-mask-3d/"
+    "tg_link": "https://gameshelf.com.ua/3ds/the-legend-of-zelda-majoras-mask-3d/",
+    "slug": "the-legend-of-zelda-majoras-mask-3d"
   },
   {
     "title": "Dragon Quest XI: Echoes of an Elusive Age",
     "description": "Dragon Quest XI: Echoes of an Elusive Age — грандіозна класична японська рольова гра, яка відтепер доступна з повною українською локалізацією тексту та текстур! Ця портативна версія в оригіналі була ексклюзивом виключно для японського ринку, тож зіграти в неї рідною мовою — справжній скарб для фанатів. Разом із командою супутників ви рятуватимете світ Ердреї, тікаючи від переслідувачів, досліджуватимете величезний світ у традиційних покрокових боях та перемикатиметесь між сучасним 3D-форматом і класичним піксельним 2D-режимом.",
     "image_url": "images/games/DragonQuestXI.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/dragon-quest-xi-echoes-of-an-elusive-age/"
+    "tg_link": "https://gameshelf.com.ua/3ds/dragon-quest-xi-echoes-of-an-elusive-age/",
+    "slug": "dragon-quest-xi-echoes-of-an-elusive-age"
   },
   {
     "title": "The Legend of Zelda: Tri Force Heroes",
     "description": "The Legend of Zelda: Tri Force Heroes — захоплива кооперативна пригодницька екшн-гра для Nintendo 3DS, яка відтепер доступна з українською локалізацією! У схибленому на моді королівстві Гайтопія жахливе прокляття змусило принцесу носити потворний комбінезон, тож троє Лінків мають об’єднати зусилля, щоб зняти чари. Проходьте підземелля разом із друзями або самостійно, перемикаючись між ляльками-допелями, спільно вирішуйте головоломки, використовуйте механіку «Тотем» і збирайте матеріали на десятки стильних костюмів із унікальними здібностями.",
     "image_url": "images/games/ZeldaTriForceHeroes.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/the-legend-of-zelda-tri-force-heroes/"
+    "tg_link": "https://gameshelf.com.ua/3ds/the-legend-of-zelda-tri-force-heroes/",
+    "slug": "the-legend-of-zelda-tri-force-heroes"
   },
   {
     "title": "Kirby: Planet Robobot",
     "description": "Kirby: Planet Robobot — яскравий та інноваційний екшен-платформер для Nintendo 3DS, який відтепер доступний з українською локалізацією! Рожевий герой вирушає рятувати рідну планету Попстар від механізованого вторгнення безжальної корпорації Хальтманна. Поглинайте ворогів і копіюйте їхні сили, як завжди, але головною фішкою частини є Броня Робота — потужний механічний екзоскелет. Руйнуйте масивні перешкоди, скануйте супротивників для посилених версій здібностей, розв’язуйте просторові головоломки та вільно переміщуйтесь між переднім і заднім планами.",
     "image_url": "images/games/KirbyPlanetRobobot.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/kirby-planet-robobot/"
+    "tg_link": "https://gameshelf.com.ua/3ds/kirby-planet-robobot/",
+    "slug": "kirby-planet-robobot"
   },
   {
     "title": "Super Mario 3D Land",
     "description": "Super Mario 3D Land — захопливий платформер для Nintendo 3DS, який ідеально поєднує класичну лінійну механіку двовимірних ігор про Маріо з просторовим тривимірним геймплеєм і відтепер доступний з українською локалізацією! Злий Боузер знову викрав принцесу Піч, і Маріо вирушає в нову яскраву подорож, щоб її врятувати. Досліджуйте різноманітні рівні, наповнені пастками, секретами та знайомими ворогами, використовуйте легендарний костюм Танукі, збирайте заховані зіркові медалі та відкривайте приховані світи.",
     "image_url": "images/games/SuperMario3DLand.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/super-mario-3d-land/"
+    "tg_link": "https://gameshelf.com.ua/3ds/super-mario-3d-land/",
+    "slug": "super-mario-3d-land"
   },
   {
     "title": "New Super Mario Bros. 2: Special Edition",
     "description": "Пориньте в улюблену платформерну пригоду від Nintendo, яка тепер доступна рідною мовою! Завантажуйте New Super Mario Bros. 2: Special Edition із українською локалізацією на свій картридж. Проходьте захопливі рівні, збирайте золоті монети та насолоджуйтеся неперевершеним класичним геймплеєм на екрані вашої Nintendo 3DS.",
     "image_url": "images/games/NewSuperMario Bros2.jpg",
-    "tg_link": "https://3ds-ua-hub.bolgar-maxym.workers.dev/t/new-super-mario-bros-2-special-edition"
+    "tg_link": "https://3ds-ua-hub.bolgar-maxym.workers.dev/t/new-super-mario-bros-2-special-edition",
+    "slug": "new-super-mario-bros-2-special-edition"
   },
   {
     "title": "Beyond the Labyrinth",
     "description": "Beyond the Labyrinth (Labyrinth no Kanata) — атмосферна рольова гра в жанрі dungeon crawler для Nintendo 3DS, яка офіційно виходила виключно для японського ринку і відтепер доступна з українською локалізацією! Група гравців несподівано потрапляє в загадковий віртуальний світ-лабіринт, де зустрічає срібловолосу дівчину, яка не бачить героїв, але відчуває їхню присутність. Об’єднайте зусилля, досліджуйте заплутані рівні, захищайте дівчину від монстрів у тактичних покрокових боях на основі магії та знайдіть шлях додому.",
     "image_url": "images/games/BeyondTheLabyrinth.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/beyond-the-labyrinth/"
+    "tg_link": "https://gameshelf.com.ua/3ds/beyond-the-labyrinth/",
+    "slug": "beyond-the-labyrinth"
   },
   {
     "title": "Resident Evil: Revelations",
     "description": "Resident Evil: Revelations для Nintendo 3DS із повною українською локалізацією тексту та текстур! Розкрийте змову світового масштабу на борту покинутого круїзного лайнера «Королева Зенобія». Разом із Джилл Валентайн та Крісом Редфілдом зупиніть розповсюдження смертоносного вірусу Т-Безодня. Чи вистачить вам набоїв та сміливості пережити цей напружений survival horror на екрані вашої консолі?",
     "image_url": "images/games/resident.png",
-    "tg_link": "https://gameshelf.com.ua/3ds/resident-evil-revelations/"
+    "tg_link": "https://gameshelf.com.ua/3ds/resident-evil-revelations/",
+    "slug": "resident-evil-revelations"
   },
   {
     "title": "Resident Evil: The Mercenaries 3D",
     "description": "Культовий екшен на виживання відтепер доступний з повною українською локалізацією. Обирайте відомих персонажів серії, кидайте виклик нескінченним хвилям заражених ворогів у динамічному аркадному режимі та змагайтеся на час. Вдосконалюйте свої бойові навички, комбінуйте атаки та насолоджуйтеся напруженим геймплеєм улюбленого шутера повністю рідною мовою.",
     "image_url": "images/games/residentmer.jpg",
-    "tg_link": "https://3ds-ua-hub.bolgar-maxym.workers.dev/t/resident-evil-the-mercenaries-3d"
+    "tg_link": "https://3ds-ua-hub.bolgar-maxym.workers.dev/t/resident-evil-the-mercenaries-3d",
+    "slug": "resident-evil-the-mercenaries-3d"
   },
   {
     "title": "Luigi's Mansion 2: Dark Moon",
     "description": "Luigi's Mansion 2: Dark Moon — захоплива пригодницька гра з елементами головоломок для Nintendo 3DS, яка відтепер доступна з українською локалізацією! Луїджі допомагає професору Е. Ґедду відновити Темний Місяць, уламки якого розлетілися долиною Івершейд, і через це привиди втратили спокій та почали бешкетувати. Досліджуйте п’ять різноманітних маєтків, розгадуйте хитромудрі загадки, шукайте скарби та ловіть привидів пилососом «Полтергаст 5000». А для спільних пригод доступний режим ScareScraper, у якому до чотирьох гравців можуть об’єднатися локально або через інтернет!",
     "image_url": "images/games/LuigisMansion2.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/luigis-mansion-2-dark-moon/"
+    "tg_link": "https://gameshelf.com.ua/3ds/luigis-mansion-2-dark-moon/",
+    "slug": "luigis-mansion-2-dark-moon"
   },
   {
     "title": "Donkey Kong Country Returns 3D",
     "description": "Donkey Kong Country Returns 3D — яскрава пригодницька платформерна гра, яка переносить класичний геймплей серії на портативну консоль Nintendo 3DS і відтепер доступна з українською локалізацією! Разом із Донкі Конгом та Дідді Конгом повертайте викрадені банани, відібрані підступним племенем Тікі Так. Пробирайтеся крізь густі джунглі, пляжі та печери, стрибайте, перекочуйтеся, подорожуйте на шахтних вагонетках і ракетних бочках та осідлайте носорога Рембі. Збирайте літери K-O-N-G і деталі пазлів, відкривайте додаткові випробування та насолоджуйтесь ексклюзивним світом із новими рівнями.",
     "image_url": "images/games/DonkeyKongCountryReturns3D.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/donkey-kong-country-returns-3d/"
+    "tg_link": "https://gameshelf.com.ua/3ds/donkey-kong-country-returns-3d/",
+    "slug": "donkey-kong-country-returns-3d"
   },
   {
     "title": "Luigi's Mansion",
     "description": "Luigi's Mansion — захоплива пригодницька гра з елементами головоломок для Nintendo 3DS, яка відтепер доступна з українською локалізацією! Луїджі отримав у подарунок цілий маєток, але незабаром з’ясував, що той населений привидами, а його брат Маріо зник. Озброївшись спеціальним пилососом «Полтергаст 3000», вирушайте досліджувати загадкові кімнати, розв’язувати головоломки, знаходити скарби та ловити примар. Використовуйте ліхтарик і функцію Strobulb, щоб оглушувати привидів перед тим, як всмоктувати їх, та насолоджуйтесь моторошною, але кумедною атмосферою маєтку.",
     "image_url": "images/games/LuigisMansion.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/luigis-mansion/"
+    "tg_link": "https://gameshelf.com.ua/3ds/luigis-mansion/",
+    "slug": "luigis-mansion"
   },
   {
     "title": "Undertale",
     "description": "Undertale для Nintendo 3DS із повною українською локалізацією тексту! Вирушайте у незабутню подорож загадковим Підземеллям у ролі дитини, яка випадково потрапила у світ вигнаних монстрів. Замість звичних боїв обирайте власний шлях: кожне ваше рішення, милосердя чи жорстокість безпосередньо впливають на розвиток сюжету та ведуть до унікальної кінцівки. Чи вистачить вам РІШУЧОСТІ визначити долю цілого підземного світу в цьому культовому інді-шедеврі на екрані вашої консолі?",
     "image_url": "images/games/Undertale.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/undertale/"
+    "tg_link": "https://gameshelf.com.ua/3ds/undertale/",
+    "slug": "undertale"
   },
   {
     "title": "Puzzle & Dragons Z + Super Mario Bros. Edition",
     "description": "Puzzle & Dragons Z + Puzzle & Dragons Super Mario Bros. Edition — унікальна збірка двох ігор для Nintendo 3DS, яка поєднує механіку головоломок «три в ряд» із рольовими елементами і відтепер доступна українською мовою! У Puzzle & Dragons Z ви станете Приборкувачем драконів, досліджуватимете підземелля та битиметеся зі зловісною організацією, щоб врятувати світ Дракомандії. А в Super Mario Bros. Edition дію перенесено до Грибного Королівства: збирайте команду улюблених персонажів, складайте комбо та допоможіть Маріо здолати Боузера й врятувати принцесу Піч.",
     "image_url": "images/games/PuzzleAndDragonsZ.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/puzzle-dragons-z-super-mario-bros-edition/"
+    "tg_link": "https://gameshelf.com.ua/3ds/puzzle-dragons-z-super-mario-bros-edition/",
+    "slug": "puzzle-and-dragons-z-super-mario-bros-edition"
   },
   {
     "title": "Taiko no Tatsujin: Dokodon! Mystery Adventure",
     "description": "Taiko no Tatsujin: Dokodon! Mystery Adventure — яскрава ритм-гра з елементами пригод та RPG для Nintendo 3DS, яка відтепер доступна з українською локалізацією! Разом із Доном Вадою та друзями вирушайте у захопливу подорож, досліджуйте таємничі локації, розплутуйте загадки та бийте в тайко-барабан точно в ритмі музики, щоб долати супротивників і відкривати нові сюжети. Гра поєднує класичний ритмічний ігролад, чималу добірку композицій та пригодницький режим із прокачуванням і зустрічами з колоритними персонажами.",
     "image_url": "images/games/TaikoNoTatsujin.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/taiko-no-tatsujin-dokodon-mystery-adventure/"
+    "tg_link": "https://gameshelf.com.ua/3ds/taiko-no-tatsujin-dokodon-mystery-adventure/",
+    "slug": "taiko-no-tatsujin-dokodon-mystery-adventure"
   },
   {
     "title": "River City: Rival Showdown",
     "description": "River City: Rival Showdown — динамічний рольовий beat ’em up для Nintendo 3DS, який є масштабним ремейком класичної River City Ransom, створеним до 30-річчя легендарної серії, і відтепер доступний з українською локалізацією! У вас є лише три ігрові дні, щоб розкрити таємничу змову. У ролі крутого старшокласника Куніо з’ясуйте, чому на нього раптово почали полювати всі ворожі банди міста, і врятуйте викрадену дівчину друга Рікі. Досліджуйте вулиці, лупцюйте хуліганів, купуйте їжу для прокачування характеристик і приймайте рішення, які приведуть до однієї з багатьох кінцівок.",
     "image_url": "images/games/RiverCityRivalShowdown.jpg",
-    "tg_link": "https://gameshelf.com.ua/3ds/river-city-rival-showdown/"
+    "tg_link": "https://gameshelf.com.ua/3ds/river-city-rival-showdown/",
+    "slug": "river-city-rival-showdown"
   },
   {
     "title": "Doki Doki Literature Club!",
     "description": "Doki Doki Literature Club! — homebrew візуальна новела з елементами психологічного горору для Nintendo 3DS, яка відтепер доступна з українською локалізацією! На перший погляд це історія про вірші, шкільні будні й спілкування з чотирма учасницями літературного клубу, але з кожним вибором і віршем сюжет усе сильніше зміщується у бік напруги та несподіваних поворотів. Порт на 3DS має галерею, колекційні матеріали, різні кінцівки та додаткові активності після проходження. Насолоджуйтесь знайомим жанром, який гра змушує по-новому переосмислити на кожному кроці.",
     "image_url": "images/games/DokiDokiLiteratureClub.jpg",
-    "tg_link": "https://3ds-ua-hub.bolgar-maxym.workers.dev/t/doki-doki-literature-club"
+    "tg_link": "https://3ds-ua-hub.bolgar-maxym.workers.dev/t/doki-doki-literature-club",
+    "slug": "doki-doki-literature-club"
   },
   {
     "title": "Lichess 3DS",
     "description": "Lichess 3DS — унікальний homebrew-проєкт і неофіційний клієнт популярної шахової платформи Lichess, який відтепер доступний із вбудованою українською локалізацією! Гра дозволяє повноцінно долучитися до світової спільноти шахістів просто на Nintendo 3DS: увійдіть до свого облікового запису, кидайте виклик гравцям з усього світу, беріть участь у рейтингових поєдинках або тренуйтеся проти комп’ютера. Проєкт використовує два екрани для поля та статистики, а фігурами зручно керувати стилусом. У ROM одразу є українська й англійська мови.",
     "image_url": "images/games/Lichess3ds.jpg",
-    "tg_link": "https://3ds-ua-hub.bolgar-maxym.workers.dev/t/lichess-3ds"
+    "tg_link": "https://3ds-ua-hub.bolgar-maxym.workers.dev/t/lichess-3ds",
+    "slug": "lichess-3ds"
   },
   {
     "title": "LoneFishing",
     "description": "LoneFishing — затишна homebrew-гра про риболовлю для Nintendo 3DS, натхненна інді-хітом WEBFISHING, яка відтепер доступна частково українською мовою! На вас чекає спокійна риболовля у стилізованому 3D-світі: досліджуйте водойми, закидайте вудку та насолоджуйтесь атмосферою гри, створеної ентузіастами-українцями спеціально під портативну консоль. Проєкт підтримує 3D-режим і пасує шанувальникам неквапливих ігор — просто візьміть вудку, слухайте природу та чекайте на свій улов у комфортному темпі.",
     "image_url": "images/games/LoneFishing.jpg",
-    "tg_link": "https://t.me/n3ds_ukr/55"
+    "tg_link": "https://t.me/n3ds_ukr/55",
+    "slug": "lonefishing"
   },
   {
     "title": "Grand Theft Auto: Chinatown Wars (NDS)",
     "description": "Grand Theft Auto: Chinatown Wars — повноцінний екшен у відкритому світі легендарної серії, створений спеціально для Nintendo DS і відтепер доступний з повною українською локалізацією тексту та графіки! У небезпечному кримінальному світі Ліберті-Сіті ви станете молодим Хуаном Лі, якому доведеться виконувати завдання для безжальних тріад, розплутувати сімейні інтриги, мститися ворогам та боротися за владу. Гра повертається до класичної камери згори, але пропонує глибокий геймплей з інноваційним використанням сенсорного екрана — від злому замків до татуювань.",
     "image_url": "images/games/GTAChinatownWars.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/gta-chinatown-wars/"
+    "tg_link": "https://gameshelf.com.ua/nds/gta-chinatown-wars/",
+    "slug": "grand-theft-auto-chinatown-wars"
   },
   {
     "title": "Animal Crossing: Wild World (NDS)",
     "description": "Animal Crossing: Wild World — культовий симулятор повсякденного життя, який став одним із головних хітів Nintendo DS і відтепер доступний із повною українською локалізацією тексту та графіки! Віртуальний світ живе за реальним часом: змінюються години доби та пори року, а кожен день приносить нові події, свята й несподівані зустрічі. Оселіться в невеличкому містечку з харизматичними тваринами, облаштовуйте будинок, створюйте дизайн одягу, ловіть рибу, збирайте комах для музею та заводьте дружбу з сусідами. Тут немає фіналу чи обов’язкових завдань — ви самі обираєте темп гри.",
     "image_url": "images/games/AnimalCrossingWildWorld.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/animal-crossing-wild-world/"
+    "tg_link": "https://gameshelf.com.ua/nds/animal-crossing-wild-world/",
+    "slug": "animal-crossing-wild-world"
   },
   {
     "title": "The Legend of Zelda: Spirit Tracks (NDS)",
     "description": "The Legend of Zelda: Spirit Tracks — чудова пригодницька гра для Nintendo DS, ідейний спадкоємець Phantom Hourglass, яка відтепер доступна з повною українською локалізацією тексту та текстур! Цього разу Лінк виступає у ролі справжнього машиніста потяга: підступний канцлер Коул викрадає тіло принцеси Зельди, щоб воскресити Короля Демонів, проте її дух залишається з героєм. Мандруйте коліями Нового Гайрула, грайте на Духовній Флейті, досліджуйте Башту Духів і беріть під контроль могутніх лицарів-Фантомів для вирішення складних головоломок.",
     "image_url": "images/games/ZeldaSpiritTracks.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/the-legend-of-zelda-spirit-tracks/"
+    "tg_link": "https://gameshelf.com.ua/nds/the-legend-of-zelda-spirit-tracks/",
+    "slug": "the-legend-of-zelda-spirit-tracks"
   },
   {
     "title": "The Legend of Zelda: Phantom Hourglass (NDS)",
     "description": "The Legend of Zelda: Phantom Hourglass — захоплива пригодницька гра для Nintendo DS, пряме продовження культової The Wind Waker, яка відтепер доступна з повною українською локалізацією тексту та текстур! Під час мандрівки незвіданими водами Великого Моря Тетру викрадає таємничий Корабель-Привид. Лінку доведеться об’єднати сили з феєю Сіелою та капітаном Лайнбеком, щоб врятувати подругу. Подорожуйте океаном на пароплаві, прокладайте маршрути стилусом на сенсорному екрані, робіть нотатки прямо на мапі та розгадуйте винахідливі головоломки у підземеллях.",
     "image_url": "images/games/ZeldaPhantomHourglass.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/the-legend-of-zelda-phantom-hourglass/"
+    "tg_link": "https://gameshelf.com.ua/nds/the-legend-of-zelda-phantom-hourglass/",
+    "slug": "the-legend-of-zelda-phantom-hourglass"
   },
   {
     "title": "METROPOLIS CRIME$ (NDS)",
     "description": "METROPOLIS CRIME$ — стильний нуарний детектив для Nintendo DS, який відтепер доступний українською мовою! Гра занурює у похмуру атмосферу загадкових злочинів і заплутаних розслідувань та активно задіює сенсорний екран для пошуку зачіпок. Тут усе тримається виключно на вашій логіці та інтуїції — жодних зайвих підказок. Досліджуйте місця злочинів у пошуках прихованих доказів, проводьте допити, ловіть підозрюваних на суперечностях і крок за кроком складайте цілісний пазл кожної справи. Відкривайте справу, збирайте факти та виводьте злочинців на чисту воду!",
     "image_url": "images/games/MetropolisCrime.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/metropolis-crime/"
+    "tg_link": "https://gameshelf.com.ua/nds/metropolis-crime/",
+    "slug": "metropolis-crimes"
   },
   {
     "title": "Phoenix Wright: Ace Attorney (NDS)",
     "description": "Phoenix Wright: Ace Attorney — захоплива пригодницька візуальна новела для Nintendo DS, яка відтепер доступна з українською локалізацією тексту та графіки! Ви стаєте молодим адвокатом Феніксом Райтом і розслідуєте злочини, збираєте докази, допитуєте свідків та відстоюєте невинність клієнтів у напружених судових засіданнях. Яскраві персонажі, несподівані сюжетні повороти та незабутня атмосфера зробили цю гру справжньою класикою консолі. Станьте на захист правди, розкрийте суперечності у свідченнях і доведіть справу до справедливого вироку.",
     "image_url": "images/games/PhoenixWrightAceAttorney.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/phoenix-wright-ace-attorney/"
+    "tg_link": "https://gameshelf.com.ua/nds/phoenix-wright-ace-attorney/",
+    "slug": "phoenix-wright-ace-attorney"
   },
   {
     "title": "Castlevania: Dawn of Sorrow (NDS)",
     "description": "Пригоди Соми Круса продовжуються в культовій грі серії Castlevania для Nintendo DS, яка відтепер доступна з повноцінною українською локалізацією. Поринайте у похмурі коридори замку Дракули, використовуйте унікальну систему збору душ ворогів для отримання нових здібностей та розкрийте темну таємницю пророцтва, насолоджуючись класичним готичним екшеном повністю рідною мовою.",
     "image_url": "images/games/CastlevaniaDawnofSorrow.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/castlevania-dawn-of-sorrow/"
+    "tg_link": "https://gameshelf.com.ua/nds/castlevania-dawn-of-sorrow/",
+    "slug": "castlevania-dawn-of-sorrow"
   },
   {
     "title": "Chrono Trigger (NDS)",
     "description": "Видатна японська рольова гра від Square Co. відтепер доступна з повною українською локалізацією. Цей розширений порт для Nintendo DS пропонує поринути у класичну пригоду юних мандрівників у часі. Досліджуйте різноманітні епохи вигаданого світу, змінюйте хід історії та спробуйте запобігти його знищенню в далекому майбутньому, насолоджуючись епічним сюжетом в одній із найкращих ігор жанру повністю рідною мовою.",
     "image_url": "images/games/ChronoTrigger.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/chrono-trigger/"
+    "tg_link": "https://gameshelf.com.ua/nds/chrono-trigger/",
+    "slug": "chrono-trigger"
   },
   {
     "title": "Radiant Historia (NDS)",
     "description": "Видатна японська рольова гра від Atlus тепер доступна з українською локалізацією. Події розгортаються на континенті Венкер, що потерпає від війни. Головний герой Сток отримує магічну Білу Хроніку, яка дозволяє подорожувати між альтернативними часовими лініями. Змінюйте минуле, приймайте доленосні рішення в різних реальностях та врятуйте світ від спустошення, насолоджуючись унікальною тактичною системою бою та глибоким нелінійним сюжетом повністю рідною мовою.",
     "image_url": "images/games/RadiantHistoria.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/radiant-historia/"
+    "tg_link": "https://gameshelf.com.ua/nds/radiant-historia/",
+    "slug": "radiant-historia"
   },
   {
     "title": "Tomodachi Collection (NDS)",
     "description": "Tomodachi Collection — культовий життєвий симулятор від Nintendo, попередник Tomodachi Life, який в оригіналі виходив лише в Японії і відтепер доступний з повною українською локалізацією! Заселяйте острів персонажами Mii та спостерігайте за їхньою дружбою, сварками, романами й кумедними новинами. Допомагайте мешканцям, налаштовуйте їхні характери та голоси, а українська версія адаптує навіть синтез мовлення Mii під рідну мову. Керуйте островом, вирішуйте проблеми сусідів і створюйте власний світ, де кожен день народжуються нові історії.",
     "image_url": "images/games/TomodachiCollection.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/tomodachi-collection/"
+    "tg_link": "https://gameshelf.com.ua/nds/tomodachi-collection/",
+    "slug": "tomodachi-collection"
   },
   {
     "title": "Orcs & Elves (NDS)",
     "description": "Orcs & Elves — олдскульна рольова гра від першої особи для Nintendo DS від Джона Кармака та id Software, яка відтепер доступна українською мовою! Ви молодий ельф із балакучим жезлом у стародавній гномській фортеці, захопленій темними силами. Версія для DS має кращу 3D-графіку за мобільний оригінал, фентезійний саундтрек і зручне керування стилусом: нижній екран — це інтерактивна карта, інвентар і швидкий доступ до зброї. Покроковий геймплей перетворює кожен крок, удар мечем чи постріл із арбалета на тактичну головоломку, а підземелля ховають схованки із золотом і дракона-торговця.",
     "image_url": "images/games/OrcsAndElves.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/orcs-elves/"
+    "tg_link": "https://gameshelf.com.ua/nds/orcs-elves/",
+    "slug": "orcs-and-elves"
   },
   {
     "title": "Etrian Odyssey (NDS)",
     "description": "Etrian Odyssey — хардкорна рольова гра від першої особи в жанрі dungeon crawler для Nintendo DS, яка відроджує дух класичних пригод і відтепер доступна з українською локалізацією тексту та текстур! Містечко Етрія вабить шукачів пригод безкраїм Іґґдрасильським Лабіринтом. Створіть гільдію з різних класів і вирушайте в підземелля, повне таємниць і монстрів. Використовуйте нижній сенсорний екран, щоб власноруч малювати детальну мапу, позначати пастки та проходи, а продумана покрокова бойова система кине справжній виклик вашим тактичним здібностям.",
     "image_url": "images/games/EtrianOdyssey.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/etrian-odyssey/"
+    "tg_link": "https://gameshelf.com.ua/nds/etrian-odyssey/",
+    "slug": "etrian-odyssey"
   },
   {
     "title": "Castlevania: Order of Ecclesia (NDS)",
     "description": "Епічне завершення трилогії Castlevania для Nintendo DS відтепер доступне з повною українською локалізацією. Станьте на шлях безстрашної войовниці Шаноа, яка використовує унікальну систему магічних гліфів замість легендарного батога. Поринайте у похмуру атмосферу ордену Екклезія, досліджуйте дикі ліси, занедбані села та зловісні зали замку, щоб розкрити таємницю втрачених спогадів, насолоджуючись видатним готичним екшеном повністю рідною мовою.",
     "image_url": "images/games/CastlevaniaOrderofEcclesia.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/castlevania-order-of-ecclesia/"
+    "tg_link": "https://gameshelf.com.ua/nds/castlevania-order-of-ecclesia/",
+    "slug": "castlevania-order-of-ecclesia"
   },
   {
     "title": "Ninja Gaiden: Dragon Sword (NDS)",
     "description": "Ninja Gaiden: Dragon Sword — надзвичайно динамічний та видовищний екшен, створений спеціально для Nintendo DS, який відтепер доступний із повною українською локалізацією тексту та графіки! У ролі легендарного майстра ніндзя Рю Хаябуси ви відправитесь у небезпечну подорож, щоб битися з демонами, виконувати карколомні трюки та досліджувати різноманітні локації. Головна фішка гри — інноваційна бойова система: майже всі переміщення, стрімкі атаки, кидки сюрікенів і нищівні комбінації виконуються виключно швидкими рухами стилусом по сенсорному екрану.",
     "image_url": "images/games/NinjaGaidenDragonSword.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/ninja-gaiden-dragon-sword/"
+    "tg_link": "https://gameshelf.com.ua/nds/ninja-gaiden-dragon-sword/",
+    "slug": "ninja-gaiden-dragon-sword"
   },
   {
     "title": "Advance Wars: Dual Strike (NDS)",
     "description": "Advance Wars: Dual Strike — чудова покрокова тактична стратегія для Nintendo DS, третя частина знаменитої серії, яка вважається однією з найкращих ігор жанру і відтепер доступна з українською локалізацією! На континенті Омега ворожа армія Чорної Діри під проводом нового безжального лідера знову розпочинає вторгнення, і Альянс Націй об’єднує сили для відбиття нападу. Керуйте технікою, авіацією та піхотою на тактичних мапах, захоплюйте міста і знищуйте ворогів. Головна інновація частини — два командири одночасно, чиї унікальні здібності об’єднуються в нищівний Dual Strike.",
     "image_url": "images/games/AdvanceWarsDualStrike.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/advance-wars-dual-strike/"
+    "tg_link": "https://gameshelf.com.ua/nds/advance-wars-dual-strike/",
+    "slug": "advance-wars-dual-strike"
   },
   {
     "title": "Dementium II (NDS)",
     "description": "Кошмар повертається у масштабному продовженні survival horror для Nintendo DS, яке відтепер доступне з повною українською локалізацією. Прокиньтеся в загадковому центрі лікування «Яскравий світанок», де замість одужання на вас чекають іржаві стіни, моторошні створіння та небезпечні таємниці. Балансуйте на тонкій межі між реальністю та божевіллям, досліджуйте темні коридори та спробуйте вирватися з цього пекла, занурившись у напружену атмосферу культової гри повністю рідною мовою.",
     "image_url": "images/games/Dementium2.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/dementium-ii/"
+    "tg_link": "https://gameshelf.com.ua/nds/dementium-ii/",
+    "slug": "dementium-ii"
   },
   {
     "title": "Козаки: Один у полі воїн (NDS)",
     "description": "Козаки: Один у полі воїн — динамічний homebrew-сурвайвер за мотивами легендарної серії «Козаки», який відтепер доступний українською мовою на Nintendo DS! Це фанатська данина класичній стратегії «Козаки: Європейські війни» у форматі напружених сутичок із нескінченними хвилями ворогів. Головна особливість порту — повна відсутність компромісів: кількість ворогів на екрані залишилася незмінною, без жодного урізання під портативне залізо. Завдяки цьому гра дарує, мабуть, наймасштабніші сутички з натовпами супротивників на цій консолі. Витримуйте натиск і доведіть, що один у полі — справжній воїн!",
     "image_url": "images/games/CossacksSurvivors.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/cossacks-survivors/"
+    "tg_link": "https://gameshelf.com.ua/nds/cossacks-survivors/",
+    "slug": "kozaky-odyn-u-poli-voin-nds"
   },
   {
     "title": "Evangelion: Ayanami Ikusei Keikaku DS (NDS)",
     "description": "Evangelion: Ayanami Ikusei Keikaku DS — унікальний симулятор виховання з елементами візуальної новели для Nintendo DS за культовим аніме Neon Genesis Evangelion, який відтепер доступний з повною українською локалізацією тексту, графіки та озвучкою! Замість нескінченних битв із Ангелами на першому плані опиняється повсякденне життя: візьміть на себе відповідальність за Рей Аянамі та Аску Ленґлі Сор’ю, плануйте їхній розпорядок дня, графік навчання, відпочинку та тренувань. Ваші рішення впливають на розвиток героїнь і перебіг історії цієї гри — японського ексклюзиву в оригіналі.",
     "image_url": "images/games/EvangelionAyanamiIkuseiKeikakuDS.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/evangelion-ayanami-ikusei-keikaku-ds/"
+    "tg_link": "https://gameshelf.com.ua/nds/evangelion-ayanami-ikusei-keikaku-ds/",
+    "slug": "evangelion-ayanami-ikusei-keikaku-ds"
   },
   {
     "title": "Dementium: The Ward (NDS)",
     "description": "Справжній survival horror для Nintendo DS відтепер доступний з повною українською локалізацією. Прокиньтеся без жодних спогадів у похмурих коридорах покинутої психіатричної лікарні «Редмур». Озброївшись лише ліхтариком, досліджуйте темні приміщення, розгадуйте моторошні таємниці клініки та спробуйте вижити серед її жахливих мешканців у цій напруженій атмосферній грі повністю рідною мовою.",
     "image_url": "images/games/DementiumTheWard.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/dementium-the-ward/"
+    "tg_link": "https://gameshelf.com.ua/nds/dementium-the-ward/",
+    "slug": "dementium-the-ward"
   },
   {
     "title": "Castlevania: Portrait of Ruin (NDS)",
     "description": "Вирушайте у небезпечну пригоду разом із двома головними героями, Джонатаном та Шарлоттою, щоб звільнити знаменитий замок Дракули від нового могутнього лиходія — підступного вампіра-художника Браунера. Замість звичних темних коридорів вам доведеться стрибати у магічні прокляті картини, кожна з яких приховує абсолютно унікальний світ: від розпечених піщаних пустель Єгипту до моторошних циркових арен. Насолоджуйтесь захопливим геймплеєм та динамічними боями культової класики повністю рідною мовою.",
     "image_url": "images/games/Portrait_of_Ruin.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/castlevania-portrait-of-ruin/"
+    "tg_link": "https://gameshelf.com.ua/nds/castlevania-portrait-of-ruin/",
+    "slug": "castlevania-portrait-of-ruin"
   },
   {
     "title": "Etrian Odyssey II: Heroes of Lagaard (NDS)",
     "description": "Etrian Odyssey II: Heroes of Lagaard — достойне продовження оригінальної хардкорної рольової гри від першої особи для Nintendo DS, яке відтепер доступне з українською локалізацією тексту та текстур! Подорож починається у Великому Герцогстві Високий Лагаард, над яким височіє велетенське дерево Іґґдрасиль. Легенди розповідають про міфічний палац, схований за хмарами на його вершині. Створіть гільдію з розширеного списку унікальних класів і вирушайте вгору крізь небезпечні яруси лабіринту, власноруч малюючи детальну мапу на нижньому екрані та позначаючи пастки, проходи й ресурси.",
     "image_url": "images/games/EtrianOdysseyII.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/etrian-odyssey-ii-heroes-of-lagaard/"
+    "tg_link": "https://gameshelf.com.ua/nds/etrian-odyssey-ii-heroes-of-lagaard/",
+    "slug": "etrian-odyssey-ii-heroes-of-lagaard"
   },
   {
     "title": "Neighbours from Hell (NDS)",
     "description": "Neighbours from Hell — кумедна та легендарна логічна аркада, яка дозволяє перетворити спокійне життя вашого надокучливого сусіда на справжній хаос, тепер і в портативному форматі Nintendo DS! На вас чекає участь у справжньому телевізійному шоу, головна мета якого — довести сусіда до сказу. Підкрадайтеся, досліджуйте будинок, розставляйте пастки та влаштовуйте капості, але не потрапляйте йому на очі. Гра поєднує гумор, стелс і головоломки, а версія для DS адаптує геймплей до керування стилусом.",
     "image_url": "images/games/NeighboursFromHell.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/neighbours-from-hell/"
+    "tg_link": "https://gameshelf.com.ua/nds/neighbours-from-hell/",
+    "slug": "neighbours-from-hell"
   },
   {
     "title": "The Dark Spire (NDS)",
     "description": "The Dark Spire — хардкорна рольова гра від першої особи для Nintendo DS, справжнє зізнання у любові до класичних настільних RPG, яка відтепер доступна з українською локалізацією! Ви очолюєте гільдію шукачів пригод, які вирушають на дослідження таємничої Темної Вежі, щоб зупинити могутнього архімага. Зберіть збалансовану команду з різних класів і рас, подолайте заплутані лабіринти, повні смертоносних пасток і монстрів. Гра вирізняється складністю, глибокою рольовою системою та можливістю перемикатися між сучасним стилем і класичним «дротяним» режимом старих ПК.",
     "image_url": "images/games/TheDarkSpire.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/dark-spire/"
+    "tg_link": "https://gameshelf.com.ua/nds/dark-spire/",
+    "slug": "the-dark-spire"
   },
   {
     "title": "Tetris DS",
     "description": "Tetris DS — легендарна класична головоломка для Nintendo DS, яка отримала нове дихання, яскраве оформлення та безліч унікальних механік і відтепер доступна з українською локалізацією тексту та графіки! На вас чекає не просто традиційне складання фігур, а цілий набір різноманітних режимів — від класичного Тетрису до тематичних випробувань, натхненних візуальним стилем і музикою таких хітів, як Super Mario Bros., The Legend of Zelda, Metroid та Donkey Kong. Гра чудово використовує можливості двох екранів, а підтримка мультиплеєра зробить її ідеальною для веселих змагань із друзями.",
     "image_url": "images/games/TetrisDS.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/tetris-ds/"
+    "tg_link": "https://gameshelf.com.ua/nds/tetris-ds/",
+    "slug": "tetris-ds"
   },
   {
     "title": "Super Mario 64 DS",
     "description": "Super Mario 64 DS — оновлена та розширена версія революційного тривимірного платформера, яка переносить еталонний геймплей культової класики з Nintendo 64 у портативний формат Nintendo DS і відтепер доступна з українською локалізацією основного тексту та графіки! На вас чекає незабутня пригода у величезному замку Принцеси Піч, картини якого є порталами в дивовижні світи. Гру ви розпочнете за Йоші, але згодом розблокуєте Маріо, Луїджі та Варіо — кожен зі своїми унікальними здібностями для просторових головоломок і пошуку захованих Зірок Сили.",
     "image_url": "images/games/SuperMario64DS.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/super-mario-64-ds/"
+    "tg_link": "https://gameshelf.com.ua/nds/super-mario-64-ds/",
+    "slug": "super-mario-64-ds"
   },
   {
     "title": "MapleStory DS",
     "description": "MapleStory DS — динамічна однокористувацька рольова екшн-гра для Nintendo DS, яка переносить світ і впізнаваний стиль надзвичайно популярної комп’ютерної MMORPG у портативний формат і відтепер доступна з українською локалізацією тексту та текстур! На відміну від онлайн-версії, тут на вас чекає повноцінна сюжетна кампанія без потреби в інтернеті. Оберіть одного з чотирьох класів — Воїна, Лучника, Мага або Злодія, кожен із власним геймплеєм, деревом навичок і історією. Досліджуйте яскравий світ, виконуйте квести та знищуйте монстрів у драйвових боях у реальному часі.",
     "image_url": "images/games/MapleStoryDS.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/maplestory-ds/"
+    "tg_link": "https://gameshelf.com.ua/nds/maplestory-ds/",
+    "slug": "maplestory-ds"
   },
   {
     "title": "Sid Meier's Civilization Revolution (NDS)",
     "description": "Sid Meier's Civilization Revolution — видатна глобальна покрокова стратегія для Nintendo DS, спеціально адаптована для консолей, яка відтепер доступна з українською локалізацією! Побудуйте власну могутню імперію від зорі людства до космічної ери: оберіть одну з 16 історичних цивілізацій і візьміть на себе роль її легендарного лідера. Досліджуйте технології, розвивайте економіку, будуйте чудеса світу, ведіть дипломатичні переговори або підкорюйте сусідів силою армії. Гра зберігає глибину серії Civilization, але пропонує швидший процес, ідеально пристосований до портативного формату.",
     "image_url": "images/games/CivilizationRevolution.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/civilization-revolution/"
+    "tg_link": "https://gameshelf.com.ua/nds/civilization-revolution/",
+    "slug": "sid-meiers-civilization-revolution"
   },
   {
     "title": "SimCity DS",
     "description": "SimCity DS — захопливий містобудівний симулятор для Nintendo DS, який переносить класичну механіку культової серії на портативну консоль і відтепер доступний з українською локалізацією! Побудуйте місто своєї мрії з нуля: розподіляйте житлові, комерційні та промислові зони, прокладайте транспортні мережі, керуйте податками та розв’язуйте щоденні проблеми громадян. Версія для DS активно використовує сенсорний екран і стилус, а кумедні радники допомагатимуть керувати містом. А ще доведеться захищати його від лих — іноді навіть дмухати в мікрофон, щоб загасити пожежу!",
     "image_url": "images/games/SimCityDS.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/simcity-ds/"
+    "tg_link": "https://gameshelf.com.ua/nds/simcity-ds/",
+    "slug": "simcity-ds"
   },
   {
     "title": "Nora and the Time Studio: The Witch of the Misty Forest (NDS)",
     "description": "Nora and the Time Studio: The Witch of the Misty Forest — унікальна рольова гра з елементами крафтингу для Nintendo DS, яка в оригіналі ніколи не видавалася за межами Японії і відтепер доступна з українською локалізацією тексту, графіки та повноцінною українською озвучкою! Це перша гра на Nintendo DS, що отримала українську озвучку. Нора за традицією клану має провести три роки далеко від дому, щоб опанувати магію керування часом. Допомагайте жителям містечка, змінюйте вік предметів магією та досліджуйте світ, щоб стати майстринею.",
     "image_url": "images/games/NoraAndTheTimeStudio.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/nora-to-toki-no-koubou/"
+    "tg_link": "https://gameshelf.com.ua/nds/nora-to-toki-no-koubou/",
+    "slug": "nora-and-the-time-studio-the-witch-of-the-misty-forest"
   },
   {
     "title": "Fullmetal Alchemist: Dual Sympathy (NDS)",
     "description": "Fullmetal Alchemist: Dual Sympathy — екшн у форматі beat ’em up для Nintendo DS за мотивами культового аніме «Сталевий алхімік», який відтепер доступний з українською локалізацією тексту та текстур! Грайте за братів Елріків, які шукають міфічний Філософський камінь, щоб повернути свої тіла. Використовуйте алхімію в бою, долайте ворогів і малюйте алхімічні знаки на сенсорному екрані. Рушайте в пригоду, де біологія, братерство та ціна людського життя перетинаються на кожному кроці, і відкрийте для себе історію, що оживає просто на портативній консолі рідною мовою.",
     "image_url": "images/games/FullmetalAlchemistDualSympathy.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/fullmetal-alchemist-dual-sympathy/"
+    "tg_link": "https://gameshelf.com.ua/nds/fullmetal-alchemist-dual-sympathy/",
+    "slug": "fullmetal-alchemist-dual-sympathy"
   },
   {
     "title": "Cookie & Cream (NDS)",
     "description": "Cookie & Cream — весела та незвичайна пригодницька головоломка від студії FromSoftware для Nintendo DS, яка чудово розкриває можливості двох екранів консолі і відтепер доступна з повною українською локалізацією тексту та графіки! На вас чекає подорож двох кумедних героїв — Кукі та Кріма, яким доведеться разом долати пастки, розгадувати загадки та проходити яскраві рівні. Кожен персонаж має власні можливості та перебуває на своєму екрані, тож успіх залежить від синхронної взаємодії та командної роботи. Насолоджуйтесь і одиночним режимом, і драйвовим кооперативом удвох із другом.",
     "image_url": "images/games/CookieAndCream.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/cookie-and-cream/"
+    "tg_link": "https://gameshelf.com.ua/nds/cookie-and-cream/",
+    "slug": "cookie-and-cream"
   },
   {
     "title": "Avatar: The Last Airbender — Into the Inferno (NDS)",
     "description": "Avatar: The Last Airbender — Into the Inferno — пригодницька екшн-гра з елементами головоломки для Nintendo DS за фінальним сезоном культового мультсеріалу «Аватар: Останній захисник», яка відтепер доступна з повною українською локалізацією! Сюжет розгортається навколо Аанга та його друзів, які готуються до вирішальної битви з Лордом Вогню Озаєм. Їм необхідно зупинити тирана до появи комети Созіна. Керуйте Аангом, Катарою, Соккою, Тоф і Зуко, використовуйте їхні стихійні здібності для головоломок і покладіть край столітній війні.",
     "image_url": "images/games/AvatarIntoTheInferno.jpg",
-    "tg_link": "https://gameshelf.com.ua/nds/avatar-the-last-airbender-into-the-inferno/"
+    "tg_link": "https://gameshelf.com.ua/nds/avatar-the-last-airbender-into-the-inferno/",
+    "slug": "avatar-the-last-airbender-into-the-inferno"
   },
   {
     "title": "The Legend of Zelda: The Minish Cap Reborn (GBA)",
     "description": "The Legend of Zelda: The Minish Cap Reborn — це покращена версія класичної пригодницької гри, яка отримала низку технічних виправлень, оновлень та повноцінну українську локалізацію. Насолоджуйтеся захопливою історією, досліджуйте чарівний світ та вирішуйте головоломки в улюбленому хіті абсолютно комфортно та повністю рідною мовою.",
     "image_url": "images/games/zeldamc.jpg",
-    "tg_link": "https://telegram.me/n3ds_ua/20/117"
+    "tg_link": "https://telegram.me/n3ds_ua/20/117",
+    "slug": "the-legend-of-zelda-the-minish-cap-reborn"
   },
   {
     "title": "Fire Emblem 7: The Blazing Blade (GBA)",
     "description": "Видатна тактична рольова гра відтепер доступна з повною українською локалізацією. Приєднуйтесь до трьох юних лордів — Лін, Елівуда та Гектора — які об'єднують свої сили для довгої мандрівки континентом Елібе. Розкрийте небезпечну змову, керуйте власною армією у класичних покрокових битвах та протистійте зловісним силам, що прагнуть занурити світ у хаос, насолоджуючись глибоким епічним сюжетом улюбленої серії повністю рідною мовою.",
     "image_url": "images/games/FireEmblem7.jpg",
-    "tg_link": "https://telegram.me/n3ds_ua/20/414"
+    "tg_link": "https://telegram.me/n3ds_ua/20/414",
+    "slug": "fire-emblem-7-the-blazing-blade"
   },
   {
     "title": "Metroid Fusion (GBA)",
     "description": "Культовий пригодницький екшн у жанрі метроїдванії відтепер доступний з повною українською локалізацією. Вирушайте на космічну біолабораторію разом із мисливицею за головами Самус Аран, щоб розслідувати наслідки загадкового вибуху. Отримавши імунітет після зараження небезпечним паразитом «X» на планеті SR388, вам доведеться зупинити його стрімке поширення станцією. Досліджуйте заплутані рівні, покращуйте свій бронекостюм та врятуйте всесвіт від загибелі, насолоджуючись класичним науково-фантастичним геймплеєм повністю рідною мовою.",
     "image_url": "images/games/MetroidFusion.jpg",
-    "tg_link": "https://telegram.me/n3ds_ua/20/416"
+    "tg_link": "https://telegram.me/n3ds_ua/20/416",
+    "slug": "metroid-fusion"
   },
   {
     "title": "Megaman Zero (GBA)",
     "description": "Культовий екшн-платформер відтепер доступний з повною українською локалізацією. Події гри розгортаються через сотні років після оригінальної серії Mega Man, коли молода вчена Сіель пробуджує легендарного реплоїда Зеро зі столітньої сплячки. Вирушайте у небезпечну місію, щоб зупинити жорстокого тирана, який влаштував геноцид невинних під прикриттям порятунку людської утопії. Опановуйте нові види зброї, проходьте динамічні рівні та відновіть справедливість у світі, насолоджуючись хардкорним геймплеєм улюбленої класики повністю рідною мовою.",
     "image_url": "images/games/MegamanZero.jpg",
-    "tg_link": "https://telegram.me/n3ds_ua/20/418"
+    "tg_link": "https://telegram.me/n3ds_ua/20/418",
+    "slug": "megaman-zero"
   },
   {
     "title": "Pokémon Red, Blue & Yellow (GB)",
     "description": "Легендарна класика, з якої почалася світова лихоманка, відтепер доступна з повною українською локалізацією. Вирушайте у захопливу подорож регіоном Канто в ролі молодого тренера, щоб зловити всіх кишенькових монстрів, перемогти Лідерів Стадіонів та стати справжнім Чемпіоном Ліги. Досліджуйте світ, тренуйте свою команду та беріть участь у тактичних покрокових боях. Обирайте між класичними версіями Red та Blue з їхніми унікальними наборами доступних створінь, або ж зануртесь у версію Yellow, натхненну популярним аніме, де ваш вірний Пікачу завжди слідуватиме поруч. Насолоджуйтесь видатними рольовими іграми для Game Boy повністю рідною мовою.",
     "image_url": "images/games/pokemonGB.jpg",
-    "tg_link": "https://telegram.me/n3ds_ua/20/429"
+    "tg_link": "https://telegram.me/n3ds_ua/20/429",
+    "slug": "pokemon-red-blue-yellow"
   },
   {
     "title": "The Legend of Zelda: Link's Awakening (GB)",
     "description": "Класична пригодницька гра для Game Boy, з якої почалися портативні мандрівки Лінка, відтепер доступна з повною українською локалізацією. Після масштабної кораблетрощі головний герой опиняється на таємничому острові Кохолінт. Щоб знайти шлях додому, вам доведеться зібрати вісім магічних музичних інструментів Сирен та розбудити могутнього Вітруба. Досліджуйте небезпечні підземелля, розгадуйте складні головоломки та насолоджуйтеся неймовірною атмосферою культового ретро-хіта повністю рідною мовою.",
     "image_url": "images/games/ZeldaLinksAwakening.jpg",
-    "tg_link": "https://telegram.me/n3ds_ua/20/51720"
+    "tg_link": "https://telegram.me/n3ds_ua/20/51720",
+    "slug": "the-legend-of-zelda-links-awakening"
   },
   {
     "title": "Super Mario Land (GB)",
     "description": "Знаковий платформер для Game Boy відтепер доступний з повною українською локалізацією. Вирушайте разом із Маріо у захопливу мандрівку чотирма унікальними світами королівства Сарасаленд, щоб врятувати принцесу Дейзі, яка дебютує саме в цій грі, від підступного лиходія Татанги. На вас чекають абсолютно нові для серії вороги, такі як мумії, статуї Моаї та акули, а також незвичні динамічні рівні, де головний герой керує підводним човном і літаком. Насолоджуйтесь оригінальним геймплеєм незвичайної класики повністю рідною мовою.",
     "image_url": "images/games/supermarioland.jpg",
-    "tg_link": "https://telegram.me/n3ds_ua/20/4046"
+    "tg_link": "https://telegram.me/n3ds_ua/20/4046",
+    "slug": "super-mario-land"
   },
   {
     "title": "Bugs Bunny: The Crazy Castle (GB)",
     "description": "Культова гра-головоломка для Game Boy відтепер доступна з повною українською локалізацією. Допоможіть кмітливому кролику Багзу Банні подолати 60 заплутаних рівнів-лабіринтів, щоб врятувати свою кохану від підступного Йосеміті Сема. Уникайте небезпек, перехитріть відомих ворогів із класичних мультфільмів та вирішуйте просторові загадки, насолоджуючись захопливим ретро-геймплеєм улюбленої гри повністю рідною мовою.",
     "image_url": "images/games/BugsBunny.jpg",
-    "tg_link": "https://telegram.me/n3ds_ua/20/2942"
+    "tg_link": "https://telegram.me/n3ds_ua/20/2942",
+    "slug": "bugs-bunny-the-crazy-castle"
   },
   {
     "title": "Pokémon Gold та Pokémon Silver (GBC)",
     "description": "Легендарне продовження серії відтепер доступне з повною українською локалізацією. Вирушайте у захопливу подорож новим регіоном Джото, де на вас чекають 100 незвіданих покемонів та вісім свіжих значків стадіонів. Досліджуйте світ, що працює за інноваційною системою реального часу зі зміною дня і ночі, тренуйте свою ідеальну команду та отримайте унікальну можливість повернутися в оригінальний регіон Канто після завершення основної сюжетної історії. Насолоджуйтесь видатними рольовими іграми для Game Boy Color повністю рідною мовою.",
     "image_url": "images/games/PokémonGold.jpg",
-    "tg_link": "https://telegram.me/n3ds_ua/20/18244"
+    "tg_link": "https://telegram.me/n3ds_ua/20/18244",
+    "slug": "pokemon-gold-silver"
   },
   {
     "title": "Mega Man X (SNES)",
     "description": "Культовий екшн-платформер, який започаткував нову епоху на SNES, відтепер доступний з повною українською локалізацією. Події гри розгортаються через століття після оригінальної серії. Коли створені людьми реплоїди зі свободою волі стають «маверіками» та розпочинають повстання під проводом колишнього лідера мисливців Сигми, у бій вступає спадкоємець легендарного андроїда — Ікс. Об'єднавши сили з висококласним воїном Зеро, вам доведеться пройти складні динамічні рівні, опанувати нові потужні здібності та врятувати світ від знищення, насолоджуючись напруженим геймплеєм повністю рідною мовою.",
     "image_url": "images/games/MegaManX.jpg",
-    "tg_link": "https://telegram.me/n3ds_ua/20/427"
+    "tg_link": "https://telegram.me/n3ds_ua/20/427",
+    "slug": "mega-man-x"
   },
   {
     "title": "Демейк Portal 64 (N64)",
     "description": "Легендарна головоломка від Valve відтепер доступна на класичній консолі Nintendo 64 завдяки вражаючому демейку Portal 64, який отримав українську локалізацію. Цей повністю функціональний порт демонструє неймовірні можливості оригінального 30-річного «заліза», зберігаючи унікальну фізику порталів та атмосферу оригіналу. Вирішуйте складні просторові загадки, проходьте тестові камери та насолоджуйтеся культовим геймплеєм з якісним текстом, дбайливо перенесеним з офіційної Steam-версії гри.",
     "image_url": "images/games/Portal64.jpg",
-    "tg_link": "https://telegram.me/n3ds_ua/20/2713"
+    "tg_link": "https://telegram.me/n3ds_ua/20/2713",
+    "slug": "portal-64"
   },
   {
     "title": "Збірка з 125+ класичних ігор NES",
     "description": "Величезна колекція з понад 125 найкращих ретро-ігор для NES відтепер доступна з повною українською локалізацією. До цієї масштабної збірки увійшли найбільш знакові проєкти, які назавжди сформували ігрову індустрію. Поринайте в ностальгію разом із такими легендарними хітами, як Super Mario Bros., The Legend of Zelda, Contra, Battle City, Castlevania, Tetris, Mega Man 2, Metroid, Teenage Mutant Ninja Turtles та багатьма іншими культовими шедеврами. Насолоджуйтеся неперевершеною 8-бітною класикою та з комфортом проходьте улюблені ігри дитинства повністю рідною мовою.",
     "image_url": "images/games/nes125.jpg",
-    "tg_link": "https://telegram.me/n3ds_ua/20/442"
+    "tg_link": "https://telegram.me/n3ds_ua/20/442",
+    "slug": "125-nes-games"
   }
 ]

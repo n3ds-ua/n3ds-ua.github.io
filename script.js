@@ -1,6 +1,12 @@
 // =========================================
 // 1. КОНФІГУРАЦІЯ ТА ІНІЦІАЛІЗАЦІЯ
 // =========================================
+// Asset paths are resolved from this script's own location, so they keep
+// working on nested pages too (e.g. games/<slug>.html), not only at root.
+const SCRIPT_DIR = document.currentScript && document.currentScript.src
+    ? new URL('.', document.currentScript.src).href
+    : '';
+
 const CTR_ICON_FILES = [
     'assets/icons/3DS - HOME Menu - Nintendo 3DS Sound - HOME Menu Icon.png',
     'assets/icons/3DS - HOME Menu - Internet Browser - Save Data Icon.png',
@@ -13,13 +19,13 @@ const CTR_ICON_FILES = [
     'assets/icons/3DS - HOME Menu - Activity Log - HOME Menu Icon.png',
     'assets/icons/3DS - HOME Menu - Download Play - HOME Menu Icon.png',
     'assets/icons/3DS - HOME Menu - Mii Maker - HOME Menu Icon.png'
-];
+].map(file => SCRIPT_DIR + file);
 
 // Створюємо аудіо об'єкти (полегшений варіант для iOS)
 const sounds = {
-    hover: new Audio('assets/sounds/SE_CTR_HOME_ICON_TOUCH.wav'),
-    click: new Audio('assets/sounds/SE_CTR_MYMENU_DECIDE.wav'),
-    folder: new Audio('assets/sounds/SE_CTR_HOME_OPEN_FOLDER.wav')
+    hover: new Audio(SCRIPT_DIR + 'assets/sounds/SE_CTR_HOME_ICON_TOUCH.wav'),
+    click: new Audio(SCRIPT_DIR + 'assets/sounds/SE_CTR_MYMENU_DECIDE.wav'),
+    folder: new Audio(SCRIPT_DIR + 'assets/sounds/SE_CTR_HOME_OPEN_FOLDER.wav')
 };
 
 let audioUnlocked = false;
@@ -101,12 +107,14 @@ async function loadContent() {
             const gamesRes = await fetch(fetchUrl + '?t=' + Date.now());
             const games = await gamesRes.json();
             
-            cachedGames = games.map(game => `
+            cachedGames = games.map((game, index) => `
                 <div class="card">
-                    ${game.image_url ? `<img src="${game.image_url}" alt="${game.title}" class="game-img">` : ''}
-                    <h3>${game.title}</h3>
+                    ${game.image_url ? (game.slug
+                        ? `<a href="games/${game.slug}.html" aria-label="Про гру ${game.title} українською"><img src="${game.image_url}" alt="${game.title} — обкладинка гри українською" class="game-img" loading="${index < 3 ? 'eager' : 'lazy'}" decoding="async"></a>`
+                        : `<img src="${game.image_url}" alt="${game.title} — обкладинка гри українською" class="game-img" loading="${index < 3 ? 'eager' : 'lazy'}" decoding="async">`) : ''}
+                    <h3>${game.slug ? `<a href="games/${game.slug}.html">${game.title}</a>` : game.title}</h3>
                     <p>${game.description}</p>
-                    <a href="${game.tg_link}" target="_blank" class="btn btn-primary external-link">Завантажити</a>
+                    <a href="${game.tg_link}" target="_blank" rel="noopener" aria-label="Завантажити ${game.title} українською" class="btn btn-primary external-link">Завантажити</a>
                 </div>
             `);
             renderMasonry(gamesContainer, cachedGames, isGamesSubpage);
@@ -121,14 +129,14 @@ async function loadContent() {
             const guidesRes = await fetch(fetchUrl + '?t=' + Date.now());
             const guides = await guidesRes.json();
             
-            cachedGuides = guides.map(guide => `
+            cachedGuides = guides.map((guide, index) => `
                 <div class="card">
-                    ${guide.image_url ? `<img src="${guide.image_url}" alt="${guide.title}" class="guide-img">` : ''}
+                    ${guide.image_url ? `<img src="${guide.image_url}" alt="${guide.title} — відеогайд для Nintendo 3DS" class="guide-img" loading="${index < 2 ? 'eager' : 'lazy'}" decoding="async">` : ''}
                     <h3>${guide.title}</h3>
                     <p>${guide.description}</p>
-                    <a href="${guide.youtube_link}" target="_blank" class="btn external-link">На YouTube</a>
+                    <a href="${guide.youtube_link}" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: ${guide.title}" class="btn external-link">На YouTube</a>
                     <br>
-                    <a href="${guide.tg_link}" target="_blank" class="btn external-link" style="margin-top:10px;">В Telegram</a>
+                    <a href="${guide.tg_link}" target="_blank" rel="noopener" aria-label="Гайд у Telegram: ${guide.title}" class="btn external-link" style="margin-top:10px;">В Telegram</a>
                 </div>
             `);
             renderMasonry(guidesContainer, cachedGuides, isGuidesSubpage);
