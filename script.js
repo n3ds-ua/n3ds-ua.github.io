@@ -141,14 +141,19 @@ async function loadContent() {
 function renderMasonry(container, itemsArray, isSubpage) {
     if (!container) return;
     container.innerHTML = '';
-    
-    container.style.display = 'flex';
-    container.style.gap = '20px';
-    container.style.alignItems = 'flex-start';
 
     let colsCount = 1;
     if (window.innerWidth > 580) colsCount = 2;
     if (window.innerWidth > 850 && isSubpage) colsCount = 3;
+
+    // Tight masonry stacking: cards keep their natural height and are
+    // stacked directly under each other (no stretched rows, no blank gaps).
+    // Each next card goes into the currently shortest column; ties go to
+    // the leftmost column, so the first row still reads left-to-right
+    // in list order (1, 2, 3 at the top).
+    container.style.display = 'flex';
+    container.style.gap = '20px';
+    container.style.alignItems = 'flex-start';
 
     const columns = [];
     for (let i = 0; i < colsCount; i++) {
@@ -157,15 +162,37 @@ function renderMasonry(container, itemsArray, isSubpage) {
         col.style.flexDirection = 'column';
         col.style.gap = '20px';
         col.style.flex = '1';
-        col.style.minWidth = '0'; 
+        col.style.minWidth = '0';
         columns.push(col);
         container.appendChild(col);
     }
 
-    itemsArray.forEach((itemHTML, index) => {
-        const colIndex = index % colsCount;
-        columns[colIndex].insertAdjacentHTML('beforeend', itemHTML);
+    itemsArray.forEach((itemHTML) => {
+        let targetCol = columns[0];
+        for (const col of columns) {
+            if (col.scrollHeight < targetCol.scrollHeight) targetCol = col;
+        }
+        targetCol.insertAdjacentHTML('beforeend', itemHTML);
     });
+
+    // Images change column heights once loaded, so balance the columns
+    // once more after they finish (a single extra pass).
+    if (!container.dataset.rebalanced) {
+        const pending = [...container.querySelectorAll('img')].filter(img => !img.complete);
+        if (pending.length > 0) {
+            let remaining = pending.length;
+            const rebalance = () => {
+                if (--remaining <= 0) {
+                    container.dataset.rebalanced = '1';
+                    renderMasonry(container, itemsArray, isSubpage);
+                }
+            };
+            pending.forEach(img => {
+                img.addEventListener('load', rebalance, { once: true });
+                img.addEventListener('error', rebalance, { once: true });
+            });
+        }
+    }
 }
 
 window.addEventListener('resize', () => {
