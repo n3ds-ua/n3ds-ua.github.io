@@ -146,6 +146,12 @@ async function loadContent() {
 
 function renderMasonry(container, itemsArray, isSubpage) {
     if (!container) return;
+
+    // Remember the scroll position so a re-render (e.g. after rotating
+    // the phone) restores it instead of jumping back to the top.
+    const savedScrollX = window.scrollX;
+    const savedScrollY = window.scrollY;
+
     container.innerHTML = '';
 
     let colsCount = 1;
@@ -181,27 +187,25 @@ function renderMasonry(container, itemsArray, isSubpage) {
         targetCol.insertAdjacentHTML('beforeend', itemHTML);
     });
 
-    // Images change column heights once loaded, so balance the columns
-    // once more after they finish (a single extra pass).
-    if (!container.dataset.rebalanced) {
-        const pending = [...container.querySelectorAll('img')].filter(img => !img.complete);
-        if (pending.length > 0) {
-            let remaining = pending.length;
-            const rebalance = () => {
-                if (--remaining <= 0) {
-                    container.dataset.rebalanced = '1';
-                    renderMasonry(container, itemsArray, isSubpage);
-                }
-            };
-            pending.forEach(img => {
-                img.addEventListener('load', rebalance, { once: true });
-                img.addEventListener('error', rebalance, { once: true });
-            });
-        }
+    // NOTE: no second "rebalance" pass after images load. Re-rendering
+    // mid-scroll rebuilt the whole grid and threw the page back to the
+    // top on phones (especially iOS Safari). The initial pass already
+    // stacks cards tightly with no gaps.
+
+    // Restore the scroll position captured above.
+    if (savedScrollY > 0) {
+        window.scrollTo(savedScrollX, savedScrollY);
     }
 }
 
+// On phones, 'resize' also fires when the browser chrome shows/hides
+// while scrolling (height changes, width stays the same). Re-rendering
+// then rebuilds the grid mid-scroll and jumps back to the top, so only
+// react to actual width changes (rotation / desktop window resize).
+let lastViewportWidth = window.innerWidth;
 window.addEventListener('resize', () => {
+    if (window.innerWidth === lastViewportWidth) return;
+    lastViewportWidth = window.innerWidth;
     clearTimeout(resizeTimer);
     resizeTimer = setTimeout(() => {
         const gamesContainer = document.getElementById('games-container');
