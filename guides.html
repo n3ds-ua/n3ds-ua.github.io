@@ -1,282 +1,123 @@
 <!DOCTYPE html>
+<!-- Створено автоматично: tools/build.py. Ігри змінюй у games.json, гайди — у guides.json -->
 <html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <!-- Google tag (gtag.js) -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Гайди та інструкції | Nintendo 3DS Україна</title>
+<meta name="description" content="12 покрокових відеогайдів українською для Nintendo 3DS: прошивка, встановлення ігор через hShop, оновлення Luma3DS, онлайн Pretendo, Wi-Fi обмін файлами і перенесення на нову SD-карту.">
+<meta name="keywords" content="прошивка 3DS, як встановити ігри 3DS, hShop, Luma3DS, GodMode9, онлайн Pretendo Nintendo 3DS, розбір 3DS, ремонт Nintendo 3DS, гайди 3DS українською, перенести ігри на нову SD карту">
+<link rel="canonical" href="https://n3ds-ua.github.io/guides.html">
+<meta name="google-site-verification" content="LssgYr9yJ-JKMjgFlSBNUdsdMdo0HJoGINHmAgInl1U">
+<meta name="author" content="Nintendo 3DS Україна (@valik4444)">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#eef1f4">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nintendo 3DS Україна"><meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Гайди та інструкції | Nintendo 3DS Україна"><meta property="og:description" content="12 покрокових відеогайдів українською для Nintendo 3DS: прошивка, встановлення ігор через hShop, оновлення Luma3DS, онлайн Pretendo, Wi-Fi обмін файлами і перенесення на нову SD-карту."><meta property="og:url" content="https://n3ds-ua.github.io/guides.html">
+<meta property="og:image" content="https://n3ds-ua.github.io/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Гайди та інструкції | Nintendo 3DS Україна"><meta name="twitter:description" content="12 покрокових відеогайдів українською для Nintendo 3DS: прошивка, встановлення ігор через hShop, оновлення Luma3DS, онлайн Pretendo, Wi-Fi обмін файлами і перенесення на нову SD-карту."><meta name="twitter:image" content="https://n3ds-ua.github.io/og.jpg">
+<link rel="icon" type="image/png" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="css/site.css?v=191091f1">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=t||'light';document.documentElement.classList.add('js')})()</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SC80284G16"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-SC80284G16');
-</script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Гайди та інструкції | Nintendo 3DS Україна</title>
-    <meta name="description" content="12 покрокових відеогайдів українською для Nintendo 3DS: прошивка, встановлення ігор через hShop, оновлення Luma3DS, онлайн Pretendo, Wi-Fi обмін файлами і перенесення на нову SD-карту.">
-    <meta name="keywords" content="прошивка 3DS, як встановити ігри 3DS, hShop, Luma3DS, GodMode9, онлайн Pretendo Nintendo 3DS, розбір 3DS, ремонт Nintendo 3DS, гайди 3DS українською, перенести ігри на нову SD карту">
-    
-    <link rel="canonical" href="https://n3ds-ua.github.io/guides.html">
-
-    <meta property="og:title" content="Гайди та інструкції | Nintendo 3DS Україна">
-    <meta property="og:description" content="12 покрокових відеогайдів українською для Nintendo 3DS: прошивка, встановлення ігор через hShop, оновлення Luma3DS, онлайн Pretendo, Wi-Fi обмін файлами і перенесення на нову SD-карту.">
-    <meta property="og:image" content="https://n3ds-ua.github.io/favicon.png">
-    <meta property="og:url" content="https://n3ds-ua.github.io/guides.html">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Nintendo 3DS Україна">
-    
-    <meta name="author" content="Nintendo 3DS Україна (@valik4444)">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="theme-color" content="#1c1c1e">
-    <meta property="og:locale" content="uk_UA">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Гайди та інструкції | Nintendo 3DS Україна">
-    <meta name="twitter:description" content="12 покрокових відеогайдів українською для Nintendo 3DS: прошивка, встановлення ігор через hShop, оновлення Luma3DS, онлайн Pretendo, Wi-Fi обмін файлами і перенесення на нову SD-карту.">
-    <meta name="twitter:image" content="https://n3ds-ua.github.io/favicon.png">
-    <link rel="apple-touch-icon" href="favicon.png">
-    <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="style.css?v=11">
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "ItemList",
-      "name": "Відеогайди та інструкції для Nintendo 3DS українською",
-      "description": "12 покрокових відеогайдів українською для Nintendo 3DS: прошивка, встановлення ігор через hShop, оновлення Luma3DS, онлайн Pretendo, Wi-Fi обмін файлами і перенесення на нову SD-карту.",
-      "numberOfItems": 12,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "item": {
-            "@type": "Article",
-            "headline": "Повний гайд із прошивки Nintendo 3DS",
-            "description": "Розкрийте весь потенціал своєї консолі завдяки універсальному україномовному відеогайду з прошивки будь-яких моделей сімейства 3DS/2DS. Дізнайтеся, як правильно підготувати SD-карту, пройти покроковий процес налаштування для версії 11.17, встановити Homebrew та опанувати корисні функції Luma3DS і Rosalina Menu. Ця інструкція допоможе вам безпечно зняти регіональні обмеження, щоб вільно запускати будь-які ігри, встановлювати українізатори та користуватися емуляторами.",
-            "url": "https://www.youtube.com/watch?v=5oKEPCt_EZA&t=2501s",
-            "image": "https://n3ds-ua.github.io/images/guides/proshivka.jpg",
-            "inLanguage": "uk-UA"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "item": {
-            "@type": "Article",
-            "headline": "Як встановити ігри на Nintendo 3DS?",
-            "description": "Дізнайтеся, як легко встановлювати ігри та корисні програми на головний екран вашої Nintendo 3DS. Цей відеогайд детально показує весь процес роботи з прошитою консоллю за допомогою менеджера файлів FBI, а також містить інструкцію зі встановлення зручного магазину додатків Universal Updater. Для виконання всіх кроків вам знадобляться лише компʼютер, кардрідер та відповідна викрутка.",
-            "url": "https://www.youtube.com/watch?v=w8cPbwDWBfQ&t=212s",
-            "image": "https://n3ds-ua.github.io/images/guides/games.jpg",
-            "inLanguage": "uk-UA"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "item": {
-            "@type": "Article",
-            "headline": "Повне налаштування та оновлення прошитої Nintendo 3DS",
-            "description": "Перегляньте детальний відеогайд із повного налаштування та оновлення прошитої консолі Nintendo 3DS. У цьому відео крок за кроком показано підготовку SD-карти, оновлення Luma3DS до актуальної версії, безпечне оновлення системного ПЗ та обов'язкове створення резервної копії (бекапу) системи через GodMode9. Також за допомогою спеціального скрипта автоматизації ви дізнаєтесь, як швидко встановити всі найважливіші додатки для роботи з консоллю: FBI, Homebrew Launcher, Anemone3DS, Checkpoint, FTPD та Universal-Updater.",
-            "url": "https://www.youtube.com/watch?v=wmpXawcCzyc&t=133s",
-            "image": "https://n3ds-ua.github.io/images/guides/nalash.jpg",
-            "inLanguage": "uk-UA"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "item": {
-            "@type": "Article",
-            "headline": "Онлайн на Nintendo 3DS: Повне налаштування Pretendo",
-            "description": "Детальна відеоінструкція з налаштування мережі Pretendo для відновлення повноцінної гри онлайн на вашій Nintendo 3DS. Дізнайтеся, як правильно оновити прошивку Luma3DS, встановити необхідний додаток Nimbus та пройти швидку реєстрацію у новій системі. У відео покроково розібрано всі ключові етапи: від огляду доступних багатокористувацьких функцій та зручного додавання друзів до ефективного вирішення поширених помилок під час підключення до серверів.",
-            "url": "https://www.youtube.com/watch?v=8cM00hgfNQw&t=847s",
-            "image": "https://n3ds-ua.github.io/images/guides/online.jpg",
-            "inLanguage": "uk-UA"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 5,
-          "item": {
-            "@type": "Article",
-            "headline": "Як змінити регіон на Nintendo 3DS!",
-            "description": "Позбудьтеся мовних обмежень на своїй консолі завдяки детальному україномовному відеогайду зі зміни регіону для будь-яких моделей сімейства Nintendo 3DS/2DS. Дізнайтеся, як правильно підготувати SD-карту та необхідні файли, створити резервну копію системи (NAND) для максимальної безпеки, пройти покроковий процес зміни регіону та відновити запуск ігор Nintendo DS за допомогою TWLFix. Ця інструкція допоможе вам безпечно змінити мову інтерфейсу (зокрема на японських пристроях), щоб вільно й комфортно користуватися консоллю та правильно налаштувати всі її функції.",
-            "url": "https://youtu.be/aS_eVuHgWCY",
-            "image": "https://n3ds-ua.github.io/images/guides/region.jpg",
-            "inLanguage": "uk-UA"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 6,
-          "item": {
-            "@type": "Article",
-            "headline": "Перенос Nintendo 3DS на нову SD карту!",
-            "description": "Дізнайтеся, як безпечно та швидко перенести всі ваші ігри, збереження та налаштування на нову SD-карту більшого об'єму для Nintendo 3DS. Ця покрокова відеоінструкція детально пояснює процес копіювання файлів та наочно показує, як правильно відформатувати накопичувач, щоб система без проблем його розпізнала і ви зберегли всю свою важливу інформацію під час апгрейду пам'яті.",
-            "url": "https://www.youtube.com/watch?v=Cuo7kY4OOzk&t=56s",
-            "image": "https://n3ds-ua.github.io/images/guides/perenosSD.jpg",
-            "inLanguage": "uk-UA"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 7,
-          "item": {
-            "@type": "Article",
-            "headline": "Як Швидко встановлювати ігри на Nintendo 3DS?",
-            "description": "Дізнайтеся про найефективніший спосіб додавання нових ігор на вашу консоль за допомогою комп'ютера та програми Custom Install. Цей детальний відеогайд демонструє, як обійти апаратні обмеження самої приставки та прискорити процес у декілька разів, використовуючи швидкодію вашого ПК та кардрідера. Ви навчитеся правильно копіювати необхідні системні ключі через GodMode9, працювати з утилітою для перенесення файлів формату CIA прямо на SD-карту та коректно завершувати налаштування. Цей метод допоможе економити години часу, щоб ви могли насолоджуватися ігровим процесом без довгого очікування.",
-            "url": "https://youtu.be/c0H_NEsujEc?si=V7_67nq0aM1-KR2J",
-            "image": "https://n3ds-ua.github.io/images/guides/custominstall.jpg",
-            "inLanguage": "uk-UA"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 8,
-          "item": {
-            "@type": "Article",
-            "headline": "Як встановити hShop на Nintendo 3DS?",
-            "description": "Дізнайтеся, як додати на свою консоль hShop — зручний безкоштовний магазин для завантаження ігор, оновлень та DLC безпосередньо через Wi-Fi. У цьому відео детально продемонстровано найшвидший процес встановлення додатка за допомогою сканування QR-коду через програму FBI. Для успішного налаштування вам знадобиться лише стабільне підключення до інтернету та будь-який пристрій (ПК або смартфон) із відкритим сайтом магазину. Це ідеальне рішення для тих, хто хоче швидко отримати доступ до величезної бібліотеки релізів прямо на екрані своєї Nintendo 3DS без постійного підключення до комп'ютера.",
-            "url": "https://youtu.be/apysaFpGXTI?si=EDacNDyeAB6ljvds",
-            "image": "https://n3ds-ua.github.io/images/guides/hshop.jpg",
-            "inLanguage": "uk-UA"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 9,
-          "item": {
-            "@type": "Article",
-            "headline": "Як грати ОНЛАЙН у Animal Crossing New Leaf?",
-            "description": "Детальний відеогайд про те, як відновити можливість грати онлайн у Animal Crossing: New Leaf на Nintendo 3DS за допомогою сервісів Pretendo після офіційного закриття серверів. У цьому відео ви знайдете покрокову інструкцію з налаштування плагіну Nimbus та необхідної мережі для безперебійного підключення. Додатково показано, які саме сюжетні кроки необхідно пройти новачкам для відкриття доступу до багатокористувацького режиму, як додавати друзів на свій острів, а також як розблокувати острів Тортімера для гри у захопливі міні-ігри разом із випадковими гравцями з усього світу.",
-            "url": "https://youtu.be/tYlIXoFXmOc",
-            "image": "https://n3ds-ua.github.io/images/guides/acnl_online.jpg",
-            "inLanguage": "uk-UA"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 10,
-          "item": {
-            "@type": "Article",
-            "headline": "Як передати файли на Nintendo 3DS через Wi-Fi (FTP)?",
-            "description": "Дізнайтеся, як зручно обмінюватися файлами між ПК та вашою Nintendo 3DS по локальній мережі без необхідності постійно виймати SD-карту. Ця відеоінструкція покроково показує процес налаштування бездротової передачі даних за допомогою додатка FTPD та стандартного провідника Windows. Зверніть увагу на важливі технічні нюанси: через апаратні обмеження консолі загальна швидкість передачі через Wi-Fi є невисокою, а папки з великою кількістю дрібних файлів копіюватимуться значно довше, ніж цілісні файли аналогічного розміру.",
-            "url": "https://youtu.be/E778WODMtAk?si=FevMbw1G7QsW2d7w",
-            "image": "https://n3ds-ua.github.io/images/guides/pc-wifi.jpg",
-            "inLanguage": "uk-UA"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 11,
-          "item": {
-            "@type": "Article",
-            "headline": "Як передати файли з Apple на Nintendo 3DS (iOS)?",
-            "description": "Дізнайтеся, як зручно обмінюватися файлами між вашим пристроєм на базі iOS та консоллю Nintendo 3DS по локальній мережі без використання комп'ютера. У цьому відео детально показано процес бездротової передачі даних за допомогою додатка FTPD для 3DS та безкоштовної програми FTPManager для вашого iPhone або iPad. Для успішного перенесення файлів вам знадобиться лише стабільне підключення обох пристроїв до однієї Wi-Fi мережі, що робить цей спосіб ідеальним та швидким рішенням для керування даними прямо з екрана вашого смартфона.",
-            "url": "https://youtu.be/MOjNOrx0KkU?si=zO9eLqFQhQSGv3t7",
-            "image": "https://n3ds-ua.github.io/images/guides/apple-wifi.jpg",
-            "inLanguage": "uk-UA"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 12,
-          "item": {
-            "@type": "Article",
-            "headline": "Як передавати файли з Android на Nintendo 3DS?",
-            "description": "Дізнайтеся, як зручно обмінюватися файлами між вашим Android-пристроєм та консоллю Nintendo 3DS по локальній мережі без використання комп'ютера. У цьому відео детально продемонстровано процес бездротової передачі даних за допомогою додатка FTPD на самій консолі та популярного файлового менеджера Cx File Explorer для вашого смартфона чи планшета. Для успішного з'єднання вам знадобиться лише стабільне підключення обох пристроїв до однієї Wi-Fi мережі, що робить цей спосіб чудовим рішенням для швидкого керування вашими файлами та іграми прямо з мобільного пристрою.",
-            "url": "https://youtu.be/guaRl3L9DZw?si=9Rhw2RkyjBvrOje3",
-            "image": "https://n3ds-ua.github.io/images/guides/android-wifi.jpg",
-            "inLanguage": "uk-UA"
-          }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Головна",
-          "item": "https://n3ds-ua.github.io/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Гайди та інструкції",
-          "item": "https://n3ds-ua.github.io/guides.html"
-        }
-      ]
-    }
-  ]
-}
-    </script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-SC80284G16')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://n3ds-ua.github.io/#site","name":"Nintendo 3DS Україна","alternateName":"Ukrainian Nintendo 3DS Community","url":"https://n3ds-ua.github.io/","inLanguage":"uk-UA","description":"Nintendo 3DS Україна: 72 українські локалізації ігор для 3DS, DS і GBA, відеогайди з прошивки та встановлення ігор, допомога новачкам і спільнота гравців.","publisher":{"@id":"https://n3ds-ua.github.io/#org"}},{"@type":"Organization","@id":"https://n3ds-ua.github.io/#org","name":"Nintendo 3DS Україна","url":"https://n3ds-ua.github.io/","logo":"https://n3ds-ua.github.io/favicon.png","sameAs":["https://telegram.me/n3ds_ua","https://www.youtube.com/channel/UCB2HD-D1ifo41o_scpBsBiA"]},{"@type":"CollectionPage","@id":"https://n3ds-ua.github.io/guides.html#page","url":"https://n3ds-ua.github.io/guides.html","name":"Гайди та інструкції | Nintendo 3DS Україна","description":"12 покрокових відеогайдів українською для Nintendo 3DS: прошивка, встановлення ігор через hShop, оновлення Luma3DS, онлайн Pretendo, Wi-Fi обмін файлами і перенесення на нову SD-карту.","inLanguage":"uk-UA","isPartOf":{"@id":"https://n3ds-ua.github.io/#site"},"primaryImageOfPage":"https://n3ds-ua.github.io/og.jpg"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Головна","item":"https://n3ds-ua.github.io/"},{"@type":"ListItem","position":2,"name":"Гайди та інструкції","item":"https://n3ds-ua.github.io/guides.html"}]},{"@type":"ItemList","name":"Відеогайди та інструкції для Nintendo 3DS українською","numberOfItems":12,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Article","headline":"Повний гайд із прошивки Nintendo 3DS","description":"Розкрийте весь потенціал своєї консолі завдяки універсальному україномовному відеогайду з прошивки будь-яких моделей сімейства 3DS/2DS. Дізнайтеся, як правильно підготувати SD-карту, пройти покроковий процес налаштування для версії 11.17, встановити Homebrew та опанувати корисні функції Luma3DS і Rosalina Menu. Ця інструкція допоможе вам безпечно зняти регіональні обмеження, щоб вільно запускати будь-які ігри, встановлювати українізатори та користуватися емуляторами.","url":"https://www.youtube.com/watch?v=5oKEPCt_EZA&t=2501s","image":"https://n3ds-ua.github.io/img/guides/proshivka.webp","inLanguage":"uk-UA"}},{"@type":"ListItem","position":2,"item":{"@type":"Article","headline":"Як встановити ігри на Nintendo 3DS?","description":"Дізнайтеся, як легко встановлювати ігри та корисні програми на головний екран вашої Nintendo 3DS. Цей відеогайд детально показує весь процес роботи з прошитою консоллю за допомогою менеджера файлів FBI, а також містить інструкцію зі встановлення зручного магазину додатків Universal Updater. Для виконання всіх кроків вам знадобляться лише компʼютер, кардрідер та відповідна викрутка.","url":"https://www.youtube.com/watch?v=w8cPbwDWBfQ&t=212s","image":"https://n3ds-ua.github.io/img/guides/games.webp","inLanguage":"uk-UA"}},{"@type":"ListItem","position":3,"item":{"@type":"Article","headline":"Повне налаштування та оновлення прошитої Nintendo 3DS","description":"Перегляньте детальний відеогайд із повного налаштування та оновлення прошитої консолі Nintendo 3DS. У цьому відео крок за кроком показано підготовку SD-карти, оновлення Luma3DS до актуальної версії, безпечне оновлення системного ПЗ та обов'язкове створення резервної копії (бекапу) системи через GodMode9. Також за допомогою спеціального скрипта автоматизації ви дізнаєтесь, як швидко встановити всі найважливіші додатки для роботи з консоллю: FBI, Homebrew Launcher, Anemone3DS, Checkpoint, FTPD та Universal-Updater.","url":"https://www.youtube.com/watch?v=wmpXawcCzyc&t=133s","image":"https://n3ds-ua.github.io/img/guides/nalash.webp","inLanguage":"uk-UA"}},{"@type":"ListItem","position":4,"item":{"@type":"Article","headline":"Онлайн на Nintendo 3DS: Повне налаштування Pretendo","description":"Детальна відеоінструкція з налаштування мережі Pretendo для відновлення повноцінної гри онлайн на вашій Nintendo 3DS. Дізнайтеся, як правильно оновити прошивку Luma3DS, встановити необхідний додаток Nimbus та пройти швидку реєстрацію у новій системі. У відео покроково розібрано всі ключові етапи: від огляду доступних багатокористувацьких функцій та зручного додавання друзів до ефективного вирішення поширених помилок під час підключення до серверів.","url":"https://www.youtube.com/watch?v=8cM00hgfNQw&t=847s","image":"https://n3ds-ua.github.io/img/guides/online.webp","inLanguage":"uk-UA"}},{"@type":"ListItem","position":5,"item":{"@type":"Article","headline":"Як змінити регіон на Nintendo 3DS!","description":"Позбудьтеся мовних обмежень на своїй консолі завдяки детальному україномовному відеогайду зі зміни регіону для будь-яких моделей сімейства Nintendo 3DS/2DS. Дізнайтеся, як правильно підготувати SD-карту та необхідні файли, створити резервну копію системи (NAND) для максимальної безпеки, пройти покроковий процес зміни регіону та відновити запуск ігор Nintendo DS за допомогою TWLFix. Ця інструкція допоможе вам безпечно змінити мову інтерфейсу (зокрема на японських пристроях), щоб вільно й комфортно користуватися консоллю та правильно налаштувати всі її функції.","url":"https://youtu.be/aS_eVuHgWCY","image":"https://n3ds-ua.github.io/img/guides/region.webp","inLanguage":"uk-UA"}},{"@type":"ListItem","position":6,"item":{"@type":"Article","headline":"Перенос Nintendo 3DS на нову SD карту!","description":"Дізнайтеся, як безпечно та швидко перенести всі ваші ігри, збереження та налаштування на нову SD-карту більшого об'єму для Nintendo 3DS. Ця покрокова відеоінструкція детально пояснює процес копіювання файлів та наочно показує, як правильно відформатувати накопичувач, щоб система без проблем його розпізнала і ви зберегли всю свою важливу інформацію під час апгрейду пам'яті.","url":"https://www.youtube.com/watch?v=Cuo7kY4OOzk&t=56s","image":"https://n3ds-ua.github.io/img/guides/perenossd.webp","inLanguage":"uk-UA"}},{"@type":"ListItem","position":7,"item":{"@type":"Article","headline":"Як Швидко встановлювати ігри на Nintendo 3DS?","description":"Дізнайтеся про найефективніший спосіб додавання нових ігор на вашу консоль за допомогою комп'ютера та програми Custom Install. Цей детальний відеогайд демонструє, як обійти апаратні обмеження самої приставки та прискорити процес у декілька разів, використовуючи швидкодію вашого ПК та кардрідера. Ви навчитеся правильно копіювати необхідні системні ключі через GodMode9, працювати з утилітою для перенесення файлів формату CIA прямо на SD-карту та коректно завершувати налаштування. Цей метод допоможе економити години часу, щоб ви могли насолоджуватися ігровим процесом без довгого очікування.","url":"https://youtu.be/c0H_NEsujEc?si=V7_67nq0aM1-KR2J","image":"https://n3ds-ua.github.io/img/guides/custominstall.webp","inLanguage":"uk-UA"}},{"@type":"ListItem","position":8,"item":{"@type":"Article","headline":"Як встановити hShop на Nintendo 3DS?","description":"Дізнайтеся, як додати на свою консоль hShop — зручний безкоштовний магазин для завантаження ігор, оновлень та DLC безпосередньо через Wi-Fi. У цьому відео детально продемонстровано найшвидший процес встановлення додатка за допомогою сканування QR-коду через програму FBI. Для успішного налаштування вам знадобиться лише стабільне підключення до інтернету та будь-який пристрій (ПК або смартфон) із відкритим сайтом магазину. Це ідеальне рішення для тих, хто хоче швидко отримати доступ до величезної бібліотеки релізів прямо на екрані своєї Nintendo 3DS без постійного підключення до комп'ютера.","url":"https://youtu.be/apysaFpGXTI?si=EDacNDyeAB6ljvds","image":"https://n3ds-ua.github.io/img/guides/hshop.webp","inLanguage":"uk-UA"}},{"@type":"ListItem","position":9,"item":{"@type":"Article","headline":"Як грати ОНЛАЙН у Animal Crossing New Leaf?","description":"Детальний відеогайд про те, як відновити можливість грати онлайн у Animal Crossing: New Leaf на Nintendo 3DS за допомогою сервісів Pretendo після офіційного закриття серверів. У цьому відео ви знайдете покрокову інструкцію з налаштування плагіну Nimbus та необхідної мережі для безперебійного підключення. Додатково показано, які саме сюжетні кроки необхідно пройти новачкам для відкриття доступу до багатокористувацького режиму, як додавати друзів на свій острів, а також як розблокувати острів Тортімера для гри у захопливі міні-ігри разом із випадковими гравцями з усього світу.","url":"https://youtu.be/tYlIXoFXmOc","image":"https://n3ds-ua.github.io/img/guides/acnl-online.webp","inLanguage":"uk-UA"}},{"@type":"ListItem","position":10,"item":{"@type":"Article","headline":"Як передати файли на Nintendo 3DS через Wi-Fi (FTP)?","description":"Дізнайтеся, як зручно обмінюватися файлами між ПК та вашою Nintendo 3DS по локальній мережі без необхідності постійно виймати SD-карту. Ця відеоінструкція покроково показує процес налаштування бездротової передачі даних за допомогою додатка FTPD та стандартного провідника Windows. Зверніть увагу на важливі технічні нюанси: через апаратні обмеження консолі загальна швидкість передачі через Wi-Fi є невисокою, а папки з великою кількістю дрібних файлів копіюватимуться значно довше, ніж цілісні файли аналогічного розміру.","url":"https://youtu.be/E778WODMtAk?si=FevMbw1G7QsW2d7w","image":"https://n3ds-ua.github.io/img/guides/pc-wifi.webp","inLanguage":"uk-UA"}},{"@type":"ListItem","position":11,"item":{"@type":"Article","headline":"Як передати файли з Apple на Nintendo 3DS (iOS)?","description":"Дізнайтеся, як зручно обмінюватися файлами між вашим пристроєм на базі iOS та консоллю Nintendo 3DS по локальній мережі без використання комп'ютера. У цьому відео детально показано процес бездротової передачі даних за допомогою додатка FTPD для 3DS та безкоштовної програми FTPManager для вашого iPhone або iPad. Для успішного перенесення файлів вам знадобиться лише стабільне підключення обох пристроїв до однієї Wi-Fi мережі, що робить цей спосіб ідеальним та швидким рішенням для керування даними прямо з екрана вашого смартфона.","url":"https://youtu.be/MOjNOrx0KkU?si=zO9eLqFQhQSGv3t7","image":"https://n3ds-ua.github.io/img/guides/apple-wifi.webp","inLanguage":"uk-UA"}},{"@type":"ListItem","position":12,"item":{"@type":"Article","headline":"Як передавати файли з Android на Nintendo 3DS?","description":"Дізнайтеся, як зручно обмінюватися файлами між вашим Android-пристроєм та консоллю Nintendo 3DS по локальній мережі без використання комп'ютера. У цьому відео детально продемонстровано процес бездротової передачі даних за допомогою додатка FTPD на самій консолі та популярного файлового менеджера Cx File Explorer для вашого смартфона чи планшета. Для успішного з'єднання вам знадобиться лише стабільне підключення обох пристроїв до однієї Wi-Fi мережі, що робить цей спосіб чудовим рішенням для швидкого керування вашими файлами та іграми прямо з мобільного пристрою.","url":"https://youtu.be/guaRl3L9DZw?si=9Rhw2RkyjBvrOje3","image":"https://n3ds-ua.github.io/img/guides/android-wifi.webp","inLanguage":"uk-UA"}}]}]}</script>
 </head>
 <body class="subpage">
-    <div id="page-loader" class="page-loader hshop-loader">
-        <div class="hshop-bg">
-            <div class="hshop-wall"></div>
-            <div class="hshop-floor"></div>
-        </div>
-        
-        <div class="hshop-line"></div>
-        <div class="hshop-squares">
-            <div class="hshop-square sq-orange"></div>
-            <div class="hshop-square sq-green"></div>
-            <div class="hshop-square sq-purple"></div>
-            <div class="hshop-square sq-blue"></div>
-        </div>
-        
-        <div class="hshop-bag-container">
-            <img src="assets/images/hshop.png" alt="hShop Bag" class="hshop-bag-img">
-        </div>
-        
-        <p class="loader-text hshop-text">Завантаження...</p>
-    </div>
-
-    <button id="scroll-to-top" class="btn floating-scroll-btn" style="opacity: 0; pointer-events: none;">↑ Вгору</button>
-
-    <header class="header header-subpage">
-        <div class="container relative-container text-center">
-            <a href="index.html" class="btn btn-back">← Головна</a>
-            <h1>Гайди та інструкції</h1>
-            <p class="page-intro">12 покрокових відеогайдів українською: прошивка Nintendo 3DS, встановлення ігор через hShop, оновлення Luma3DS, налаштування онлайну Pretendo, обмін файлами через Wi-Fi та перенесення на нову SD-карту.</p>
-            <div class="header-controls">
-                <button id="theme-toggle" class="btn">Темна тема</button>
-            </div>
-        </div>
-    </header>
-
-    <main class="container text-center">
-        <section class="block-section">
-            <div id="guides-container" class="grid-container col-3">
-            <noscript>
-                <div style="text-align:left; max-width:640px; margin:0 auto; line-height:1.7;"><p>Список відеогайдів (12). Увімкніть JavaScript, щоб бачити картинки та описи:</p>
-                <ul>
-                    <li><a href="https://www.youtube.com/watch?v=5oKEPCt_EZA&amp;t=2501s" rel="noopener">Повний гайд із прошивки Nintendo 3DS</a></li>
-                    <li><a href="https://www.youtube.com/watch?v=w8cPbwDWBfQ&amp;t=212s" rel="noopener">Як встановити ігри на Nintendo 3DS?</a></li>
-                    <li><a href="https://www.youtube.com/watch?v=wmpXawcCzyc&amp;t=133s" rel="noopener">Повне налаштування та оновлення прошитої Nintendo 3DS</a></li>
-                    <li><a href="https://www.youtube.com/watch?v=8cM00hgfNQw&amp;t=847s" rel="noopener">Онлайн на Nintendo 3DS: Повне налаштування Pretendo</a></li>
-                    <li><a href="https://youtu.be/aS_eVuHgWCY" rel="noopener">Як змінити регіон на Nintendo 3DS!</a></li>
-                    <li><a href="https://www.youtube.com/watch?v=Cuo7kY4OOzk&amp;t=56s" rel="noopener">Перенос Nintendo 3DS на нову SD карту!</a></li>
-                    <li><a href="https://youtu.be/c0H_NEsujEc?si=V7_67nq0aM1-KR2J" rel="noopener">Як Швидко встановлювати ігри на Nintendo 3DS?</a></li>
-                    <li><a href="https://youtu.be/apysaFpGXTI?si=EDacNDyeAB6ljvds" rel="noopener">Як встановити hShop на Nintendo 3DS?</a></li>
-                    <li><a href="https://youtu.be/tYlIXoFXmOc" rel="noopener">Як грати ОНЛАЙН у Animal Crossing New Leaf?</a></li>
-                    <li><a href="https://youtu.be/E778WODMtAk?si=FevMbw1G7QsW2d7w" rel="noopener">Як передати файли на Nintendo 3DS через Wi-Fi (FTP)?</a></li>
-                    <li><a href="https://youtu.be/MOjNOrx0KkU?si=zO9eLqFQhQSGv3t7" rel="noopener">Як передати файли з Apple на Nintendo 3DS (iOS)?</a></li>
-                    <li><a href="https://youtu.be/guaRl3L9DZw?si=9Rhw2RkyjBvrOje3" rel="noopener">Як передавати файли з Android на Nintendo 3DS?</a></li>
-                </ul>
-                </div>
-            </noscript>
-        </div>
-        </section>
-    </main>
-
-    <footer class="footer text-center">
-        <p>Створено з повагою до оригінального заліза. © 2026 by @valik4444.</p>
-    </footer>
-
-    <script src="script.js?v=5"></script>
+<header class="bar"><img src="img/logo.webp" alt="Логотип Nintendo 3DS Україна" class="header-logo" width="400" height="400"><a class="back" href="index.html">← Головна</a><nav aria-label="Сторінки"><a href="games.html">Всі ігри</a><a href="guides.html" aria-current=page>Гайди</a></nav>
+<button id="theme-toggle" class="btn" type="button">Темна тема</button></header>
+<main>
+<section class="subhead"><div class="wrap"><h1>Гайди та інструкції</h1><p class="page-intro">12 покрокових відеогайдів українською: прошивка Nintendo 3DS, встановлення ігор через hShop, оновлення Luma3DS, налаштування онлайну Pretendo, обмін файлами через Wi-Fi та перенесення на нову SD-карту.</p></div><div class="shelf apps" aria-hidden="true"><img src="img/icons/internet-browser.png" alt="" width="184" height="184" style="--k:-3"><img src="img/icons/nintendo-3ds-sound.png" alt="" width="184" height="184" style="--k:-2"><img src="img/icons/game-notes.png" alt="" width="184" height="184" style="--k:-1"><img src="img/icons/system-settings.png" alt="" width="184" height="184" style="--k:0"><img src="img/icons/nintendo-3ds-camera.png" alt="" width="184" height="184" style="--k:1"><img src="img/icons/download-play.png" alt="" width="184" height="184" style="--k:2"><img src="img/icons/friend-list.png" alt="" width="184" height="184" style="--k:3"></div></section>
+<section class="guides catalog"><div class="wrap"><div class="grid guides-grid"><article class="card guide">
+  <div class="media"><img src="img/guides/proshivka.webp" width="720" height="405" alt="Повний гайд із прошивки Nintendo 3DS — відеогайд для Nintendo 3DS" loading="lazy" decoding="async"></div>
+  <div class="body"><h3>Повний гайд із прошивки Nintendo 3DS</h3>
+  <p class="desc">Розкрийте весь потенціал своєї консолі завдяки універсальному україномовному відеогайду з прошивки будь-яких моделей сімейства 3DS/2DS. Дізнайтеся, як правильно підготувати SD-карту, пройти покроковий процес налаштування для версії 11.17, встановити Homebrew та опанувати корисні функції Luma3DS і Rosalina Menu. Ця інструкція допоможе вам безпечно зняти регіональні обмеження, щоб вільно запускати будь-які ігри, встановлювати українізатори та користуватися емуляторами.</p>
+  <div class="acts"><a href="https://www.youtube.com/watch?v=5oKEPCt_EZA&amp;t=2501s" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: Повний гайд із прошивки Nintendo 3DS" class="btn btn-yt">На YouTube</a>
+  <a href="https://telegram.me/n3ds_ua/14262/81006" target="_blank" rel="noopener" aria-label="Гайд у Telegram: Повний гайд із прошивки Nintendo 3DS" class="btn btn-tg">В Telegram</a></div></div>
+</article>
+<article class="card guide">
+  <div class="media"><img src="img/guides/games.webp" width="720" height="405" alt="Як встановити ігри на Nintendo 3DS? — відеогайд для Nintendo 3DS" loading="lazy" decoding="async"></div>
+  <div class="body"><h3>Як встановити ігри на Nintendo 3DS?</h3>
+  <p class="desc">Дізнайтеся, як легко встановлювати ігри та корисні програми на головний екран вашої Nintendo 3DS. Цей відеогайд детально показує весь процес роботи з прошитою консоллю за допомогою менеджера файлів FBI, а також містить інструкцію зі встановлення зручного магазину додатків Universal Updater. Для виконання всіх кроків вам знадобляться лише компʼютер, кардрідер та відповідна викрутка.</p>
+  <div class="acts"><a href="https://www.youtube.com/watch?v=w8cPbwDWBfQ&amp;t=212s" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: Як встановити ігри на Nintendo 3DS?" class="btn btn-yt">На YouTube</a>
+  <a href="https://telegram.me/n3ds_ua/14262/14267" target="_blank" rel="noopener" aria-label="Гайд у Telegram: Як встановити ігри на Nintendo 3DS?" class="btn btn-tg">В Telegram</a></div></div>
+</article>
+<article class="card guide">
+  <div class="media"><img src="img/guides/nalash.webp" width="720" height="405" alt="Повне налаштування та оновлення прошитої Nintendo 3DS — відеогайд для Nintendo 3DS" loading="lazy" decoding="async"></div>
+  <div class="body"><h3>Повне налаштування та оновлення прошитої Nintendo 3DS</h3>
+  <p class="desc">Перегляньте детальний відеогайд із повного налаштування та оновлення прошитої консолі Nintendo 3DS. У цьому відео крок за кроком показано підготовку SD-карти, оновлення Luma3DS до актуальної версії, безпечне оновлення системного ПЗ та обов&#x27;язкове створення резервної копії (бекапу) системи через GodMode9. Також за допомогою спеціального скрипта автоматизації ви дізнаєтесь, як швидко встановити всі найважливіші додатки для роботи з консоллю: FBI, Homebrew Launcher, Anemone3DS, Checkpoint, FTPD та Universal-Updater.</p>
+  <div class="acts"><a href="https://www.youtube.com/watch?v=wmpXawcCzyc&amp;t=133s" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: Повне налаштування та оновлення прошитої Nintendo 3DS" class="btn btn-yt">На YouTube</a>
+  <a href="https://telegram.me/n3ds_ua/14262/21555" target="_blank" rel="noopener" aria-label="Гайд у Telegram: Повне налаштування та оновлення прошитої Nintendo 3DS" class="btn btn-tg">В Telegram</a></div></div>
+</article>
+<article class="card guide">
+  <div class="media"><img src="img/guides/online.webp" width="720" height="405" alt="Онлайн на Nintendo 3DS: Повне налаштування Pretendo — відеогайд для Nintendo 3DS" loading="lazy" decoding="async"></div>
+  <div class="body"><h3>Онлайн на Nintendo 3DS: Повне налаштування Pretendo</h3>
+  <p class="desc">Детальна відеоінструкція з налаштування мережі Pretendo для відновлення повноцінної гри онлайн на вашій Nintendo 3DS. Дізнайтеся, як правильно оновити прошивку Luma3DS, встановити необхідний додаток Nimbus та пройти швидку реєстрацію у новій системі. У відео покроково розібрано всі ключові етапи: від огляду доступних багатокористувацьких функцій та зручного додавання друзів до ефективного вирішення поширених помилок під час підключення до серверів.</p>
+  <div class="acts"><a href="https://www.youtube.com/watch?v=8cM00hgfNQw&amp;t=847s" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: Онлайн на Nintendo 3DS: Повне налаштування Pretendo" class="btn btn-yt">На YouTube</a>
+  <a href="https://telegram.me/n3ds_ua/14262/30077" target="_blank" rel="noopener" aria-label="Гайд у Telegram: Онлайн на Nintendo 3DS: Повне налаштування Pretendo" class="btn btn-tg">В Telegram</a></div></div>
+</article>
+<article class="card guide">
+  <div class="media"><img src="img/guides/region.webp" width="720" height="405" alt="Як змінити регіон на Nintendo 3DS! — відеогайд для Nintendo 3DS" loading="lazy" decoding="async"></div>
+  <div class="body"><h3>Як змінити регіон на Nintendo 3DS!</h3>
+  <p class="desc">Позбудьтеся мовних обмежень на своїй консолі завдяки детальному україномовному відеогайду зі зміни регіону для будь-яких моделей сімейства Nintendo 3DS/2DS. Дізнайтеся, як правильно підготувати SD-карту та необхідні файли, створити резервну копію системи (NAND) для максимальної безпеки, пройти покроковий процес зміни регіону та відновити запуск ігор Nintendo DS за допомогою TWLFix. Ця інструкція допоможе вам безпечно змінити мову інтерфейсу (зокрема на японських пристроях), щоб вільно й комфортно користуватися консоллю та правильно налаштувати всі її функції.</p>
+  <div class="acts"><a href="https://youtu.be/aS_eVuHgWCY" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: Як змінити регіон на Nintendo 3DS!" class="btn btn-yt">На YouTube</a>
+  <a href="https://telegram.me/n3ds_ua/14262/125690" target="_blank" rel="noopener" aria-label="Гайд у Telegram: Як змінити регіон на Nintendo 3DS!" class="btn btn-tg">В Telegram</a></div></div>
+</article>
+<article class="card guide">
+  <div class="media"><img src="img/guides/perenossd.webp" width="720" height="405" alt="Перенос Nintendo 3DS на нову SD карту! — відеогайд для Nintendo 3DS" loading="lazy" decoding="async"></div>
+  <div class="body"><h3>Перенос Nintendo 3DS на нову SD карту!</h3>
+  <p class="desc">Дізнайтеся, як безпечно та швидко перенести всі ваші ігри, збереження та налаштування на нову SD-карту більшого об&#x27;єму для Nintendo 3DS. Ця покрокова відеоінструкція детально пояснює процес копіювання файлів та наочно показує, як правильно відформатувати накопичувач, щоб система без проблем його розпізнала і ви зберегли всю свою важливу інформацію під час апгрейду пам&#x27;яті.</p>
+  <div class="acts"><a href="https://www.youtube.com/watch?v=Cuo7kY4OOzk&amp;t=56s" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: Перенос Nintendo 3DS на нову SD карту!" class="btn btn-yt">На YouTube</a>
+  <a href="https://telegram.me/n3ds_ua/14262/26499" target="_blank" rel="noopener" aria-label="Гайд у Telegram: Перенос Nintendo 3DS на нову SD карту!" class="btn btn-tg">В Telegram</a></div></div>
+</article>
+<article class="card guide">
+  <div class="media"><img src="img/guides/custominstall.webp" width="720" height="405" alt="Як Швидко встановлювати ігри на Nintendo 3DS? — відеогайд для Nintendo 3DS" loading="lazy" decoding="async"></div>
+  <div class="body"><h3>Як Швидко встановлювати ігри на Nintendo 3DS?</h3>
+  <p class="desc">Дізнайтеся про найефективніший спосіб додавання нових ігор на вашу консоль за допомогою комп&#x27;ютера та програми Custom Install. Цей детальний відеогайд демонструє, як обійти апаратні обмеження самої приставки та прискорити процес у декілька разів, використовуючи швидкодію вашого ПК та кардрідера. Ви навчитеся правильно копіювати необхідні системні ключі через GodMode9, працювати з утилітою для перенесення файлів формату CIA прямо на SD-карту та коректно завершувати налаштування. Цей метод допоможе економити години часу, щоб ви могли насолоджуватися ігровим процесом без довгого очікування.</p>
+  <div class="acts"><a href="https://youtu.be/c0H_NEsujEc?si=V7_67nq0aM1-KR2J" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: Як Швидко встановлювати ігри на Nintendo 3DS?" class="btn btn-yt">На YouTube</a>
+  <a href="https://telegram.me/n3ds_ua/14262/15608" target="_blank" rel="noopener" aria-label="Гайд у Telegram: Як Швидко встановлювати ігри на Nintendo 3DS?" class="btn btn-tg">В Telegram</a></div></div>
+</article>
+<article class="card guide">
+  <div class="media"><img src="img/guides/hshop.webp" width="720" height="405" alt="Як встановити hShop на Nintendo 3DS? — відеогайд для Nintendo 3DS" loading="lazy" decoding="async"></div>
+  <div class="body"><h3>Як встановити hShop на Nintendo 3DS?</h3>
+  <p class="desc">Дізнайтеся, як додати на свою консоль hShop — зручний безкоштовний магазин для завантаження ігор, оновлень та DLC безпосередньо через Wi-Fi. У цьому відео детально продемонстровано найшвидший процес встановлення додатка за допомогою сканування QR-коду через програму FBI. Для успішного налаштування вам знадобиться лише стабільне підключення до інтернету та будь-який пристрій (ПК або смартфон) із відкритим сайтом магазину. Це ідеальне рішення для тих, хто хоче швидко отримати доступ до величезної бібліотеки релізів прямо на екрані своєї Nintendo 3DS без постійного підключення до комп&#x27;ютера.</p>
+  <div class="acts"><a href="https://youtu.be/apysaFpGXTI?si=EDacNDyeAB6ljvds" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: Як встановити hShop на Nintendo 3DS?" class="btn btn-yt">На YouTube</a>
+  <a href="https://telegram.me/n3ds_ua/14262/14316" target="_blank" rel="noopener" aria-label="Гайд у Telegram: Як встановити hShop на Nintendo 3DS?" class="btn btn-tg">В Telegram</a></div></div>
+</article>
+<article class="card guide">
+  <div class="media"><img src="img/guides/acnl-online.webp" width="720" height="405" alt="Як грати ОНЛАЙН у Animal Crossing New Leaf? — відеогайд для Nintendo 3DS" loading="lazy" decoding="async"></div>
+  <div class="body"><h3>Як грати ОНЛАЙН у Animal Crossing New Leaf?</h3>
+  <p class="desc">Детальний відеогайд про те, як відновити можливість грати онлайн у Animal Crossing: New Leaf на Nintendo 3DS за допомогою сервісів Pretendo після офіційного закриття серверів. У цьому відео ви знайдете покрокову інструкцію з налаштування плагіну Nimbus та необхідної мережі для безперебійного підключення. Додатково показано, які саме сюжетні кроки необхідно пройти новачкам для відкриття доступу до багатокористувацького режиму, як додавати друзів на свій острів, а також як розблокувати острів Тортімера для гри у захопливі міні-ігри разом із випадковими гравцями з усього світу.</p>
+  <div class="acts"><a href="https://youtu.be/tYlIXoFXmOc" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: Як грати ОНЛАЙН у Animal Crossing New Leaf?" class="btn btn-yt">На YouTube</a>
+  <a href="https://telegram.me/n3ds_ua/14262/30952" target="_blank" rel="noopener" aria-label="Гайд у Telegram: Як грати ОНЛАЙН у Animal Crossing New Leaf?" class="btn btn-tg">В Telegram</a></div></div>
+</article>
+<article class="card guide">
+  <div class="media"><img src="img/guides/pc-wifi.webp" width="720" height="405" alt="Як передати файли на Nintendo 3DS через Wi-Fi (FTP)? — відеогайд для Nintendo 3DS" loading="lazy" decoding="async"></div>
+  <div class="body"><h3>Як передати файли на Nintendo 3DS через Wi-Fi (FTP)?</h3>
+  <p class="desc">Дізнайтеся, як зручно обмінюватися файлами між ПК та вашою Nintendo 3DS по локальній мережі без необхідності постійно виймати SD-карту. Ця відеоінструкція покроково показує процес налаштування бездротової передачі даних за допомогою додатка FTPD та стандартного провідника Windows. Зверніть увагу на важливі технічні нюанси: через апаратні обмеження консолі загальна швидкість передачі через Wi-Fi є невисокою, а папки з великою кількістю дрібних файлів копіюватимуться значно довше, ніж цілісні файли аналогічного розміру.</p>
+  <div class="acts"><a href="https://youtu.be/E778WODMtAk?si=FevMbw1G7QsW2d7w" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: Як передати файли на Nintendo 3DS через Wi-Fi (FTP)?" class="btn btn-yt">На YouTube</a>
+  <a href="https://telegram.me/n3ds_ua/14262/15644" target="_blank" rel="noopener" aria-label="Гайд у Telegram: Як передати файли на Nintendo 3DS через Wi-Fi (FTP)?" class="btn btn-tg">В Telegram</a></div></div>
+</article>
+<article class="card guide">
+  <div class="media"><img src="img/guides/apple-wifi.webp" width="720" height="405" alt="Як передати файли з Apple на Nintendo 3DS (iOS)? — відеогайд для Nintendo 3DS" loading="lazy" decoding="async"></div>
+  <div class="body"><h3>Як передати файли з Apple на Nintendo 3DS (iOS)?</h3>
+  <p class="desc">Дізнайтеся, як зручно обмінюватися файлами між вашим пристроєм на базі iOS та консоллю Nintendo 3DS по локальній мережі без використання комп&#x27;ютера. У цьому відео детально показано процес бездротової передачі даних за допомогою додатка FTPD для 3DS та безкоштовної програми FTPManager для вашого iPhone або iPad. Для успішного перенесення файлів вам знадобиться лише стабільне підключення обох пристроїв до однієї Wi-Fi мережі, що робить цей спосіб ідеальним та швидким рішенням для керування даними прямо з екрана вашого смартфона.</p>
+  <div class="acts"><a href="https://youtu.be/MOjNOrx0KkU?si=zO9eLqFQhQSGv3t7" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: Як передати файли з Apple на Nintendo 3DS (iOS)?" class="btn btn-yt">На YouTube</a>
+  <a href="https://telegram.me/n3ds_ua/14262/16382" target="_blank" rel="noopener" aria-label="Гайд у Telegram: Як передати файли з Apple на Nintendo 3DS (iOS)?" class="btn btn-tg">В Telegram</a></div></div>
+</article>
+<article class="card guide">
+  <div class="media"><img src="img/guides/android-wifi.webp" width="720" height="405" alt="Як передавати файли з Android на Nintendo 3DS? — відеогайд для Nintendo 3DS" loading="lazy" decoding="async"></div>
+  <div class="body"><h3>Як передавати файли з Android на Nintendo 3DS?</h3>
+  <p class="desc">Дізнайтеся, як зручно обмінюватися файлами між вашим Android-пристроєм та консоллю Nintendo 3DS по локальній мережі без використання комп&#x27;ютера. У цьому відео детально продемонстровано процес бездротової передачі даних за допомогою додатка FTPD на самій консолі та популярного файлового менеджера Cx File Explorer для вашого смартфона чи планшета. Для успішного з&#x27;єднання вам знадобиться лише стабільне підключення обох пристроїв до однієї Wi-Fi мережі, що робить цей спосіб чудовим рішенням для швидкого керування вашими файлами та іграми прямо з мобільного пристрою.</p>
+  <div class="acts"><a href="https://youtu.be/guaRl3L9DZw?si=9Rhw2RkyjBvrOje3" target="_blank" rel="noopener" aria-label="Дивитися відеогайд: Як передавати файли з Android на Nintendo 3DS?" class="btn btn-yt">На YouTube</a>
+  <a href="https://telegram.me/n3ds_ua/14262/15867" target="_blank" rel="noopener" aria-label="Гайд у Telegram: Як передавати файли з Android на Nintendo 3DS?" class="btn btn-tg">В Telegram</a></div></div>
+</article></div></div></section>
+</main>
+<footer class="foot"><div class="wrap"><p>Створено з повагою до оригінального заліза. © 2026 by @valik4444</p></div></footer>
+<button id="scroll-to-top" class="btn float off" type="button">↑ Вгору</button>
+<script src="js/site.js?v=65ca2e76" defer></script>
+<script src="js/catalog.js?v=8a2d93af" defer></script>
 </body>
 </html>

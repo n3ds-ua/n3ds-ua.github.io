@@ -1,366 +1,102 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://n3ds-ua.github.io/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/ctgp7.png</image:loc>
-        <image:title>Mario Kart 7 (CTGP-7)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/resident.png</image:loc>
-        <image:title>Resident Evil: Revelations</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/ZeldaOcarinaOfTime3D.jpg</image:loc>
-        <image:title>The Legend of Zelda: Ocarina of Time 3D</image:title>
-      </image:image>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/ctgp7.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/resident.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/zeldaocarinaoftime3d.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://n3ds-ua.github.io/games.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/ZeldaOcarinaOfTime3D.jpg</image:loc>
-        <image:title>The Legend of Zelda: Ocarina of Time 3D</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/mariokart7.jpg</image:loc>
-        <image:title>Mario Kart 7</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/ctgp7.png</image:loc>
-        <image:title>Mario Kart 7 (CTGP-7)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/ZeldaALinkBetweenWorlds.jpg</image:loc>
-        <image:title>The Legend of Zelda: A Link Between Worlds</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/PersonaQ2NewCinemaLabyrinth.jpg</image:loc>
-        <image:title>Persona Q2: New Cinema Labyrinth</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/HighSchoolDxD.jpg</image:loc>
-        <image:title>High School DxD</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/MetroidSamusReturns.jpg</image:loc>
-        <image:title>Metroid: Samus Returns</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/PaperMarioStickerStar.jpg</image:loc>
-        <image:title>Paper Mario: Sticker Star</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/CossacksSurvivors.jpg</image:loc>
-        <image:title>Козаки: Один у полі воїн (3DS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/ZeldaMajorasMask3D.jpg</image:loc>
-        <image:title>The Legend of Zelda: Majora's Mask 3D</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/DragonQuestXI.jpg</image:loc>
-        <image:title>Dragon Quest XI: Echoes of an Elusive Age</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/ZeldaTriForceHeroes.jpg</image:loc>
-        <image:title>The Legend of Zelda: Tri Force Heroes</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/KirbyPlanetRobobot.jpg</image:loc>
-        <image:title>Kirby: Planet Robobot</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/SuperMario3DLand.jpg</image:loc>
-        <image:title>Super Mario 3D Land</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/NewSuperMario%20Bros2.jpg</image:loc>
-        <image:title>New Super Mario Bros. 2: Special Edition</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/BeyondTheLabyrinth.jpg</image:loc>
-        <image:title>Beyond the Labyrinth</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/resident.png</image:loc>
-        <image:title>Resident Evil: Revelations</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/residentmer.jpg</image:loc>
-        <image:title>Resident Evil: The Mercenaries 3D</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/LuigisMansion2.jpg</image:loc>
-        <image:title>Luigi's Mansion 2: Dark Moon</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/DonkeyKongCountryReturns3D.jpg</image:loc>
-        <image:title>Donkey Kong Country Returns 3D</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/LuigisMansion.jpg</image:loc>
-        <image:title>Luigi's Mansion</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/Undertale.jpg</image:loc>
-        <image:title>Undertale</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/PuzzleAndDragonsZ.jpg</image:loc>
-        <image:title>Puzzle &amp; Dragons Z + Super Mario Bros. Edition</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/TaikoNoTatsujin.jpg</image:loc>
-        <image:title>Taiko no Tatsujin: Dokodon! Mystery Adventure</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/RiverCityRivalShowdown.jpg</image:loc>
-        <image:title>River City: Rival Showdown</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/DokiDokiLiteratureClub.jpg</image:loc>
-        <image:title>Doki Doki Literature Club!</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/Lichess3ds.jpg</image:loc>
-        <image:title>Lichess 3DS</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/LoneFishing.jpg</image:loc>
-        <image:title>LoneFishing</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/GTAChinatownWars.jpg</image:loc>
-        <image:title>Grand Theft Auto: Chinatown Wars (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/AnimalCrossingWildWorld.jpg</image:loc>
-        <image:title>Animal Crossing: Wild World (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/ZeldaSpiritTracks.jpg</image:loc>
-        <image:title>The Legend of Zelda: Spirit Tracks (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/ZeldaPhantomHourglass.jpg</image:loc>
-        <image:title>The Legend of Zelda: Phantom Hourglass (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/MetropolisCrime.jpg</image:loc>
-        <image:title>METROPOLIS CRIME$ (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/PhoenixWrightAceAttorney.jpg</image:loc>
-        <image:title>Phoenix Wright: Ace Attorney (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/CastlevaniaDawnofSorrow.jpg</image:loc>
-        <image:title>Castlevania: Dawn of Sorrow (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/ChronoTrigger.jpg</image:loc>
-        <image:title>Chrono Trigger (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/RadiantHistoria.jpg</image:loc>
-        <image:title>Radiant Historia (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/TomodachiCollection.jpg</image:loc>
-        <image:title>Tomodachi Collection (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/OrcsAndElves.jpg</image:loc>
-        <image:title>Orcs &amp; Elves (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/EtrianOdyssey.jpg</image:loc>
-        <image:title>Etrian Odyssey (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/CastlevaniaOrderofEcclesia.jpg</image:loc>
-        <image:title>Castlevania: Order of Ecclesia (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/NinjaGaidenDragonSword.jpg</image:loc>
-        <image:title>Ninja Gaiden: Dragon Sword (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/AdvanceWarsDualStrike.jpg</image:loc>
-        <image:title>Advance Wars: Dual Strike (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/Dementium2.jpg</image:loc>
-        <image:title>Dementium II (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/EvangelionAyanamiIkuseiKeikakuDS.jpg</image:loc>
-        <image:title>Evangelion: Ayanami Ikusei Keikaku DS (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/DementiumTheWard.jpg</image:loc>
-        <image:title>Dementium: The Ward (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/Portrait_of_Ruin.jpg</image:loc>
-        <image:title>Castlevania: Portrait of Ruin (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/EtrianOdysseyII.jpg</image:loc>
-        <image:title>Etrian Odyssey II: Heroes of Lagaard (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/NeighboursFromHell.jpg</image:loc>
-        <image:title>Neighbours from Hell (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/TheDarkSpire.jpg</image:loc>
-        <image:title>The Dark Spire (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/TetrisDS.jpg</image:loc>
-        <image:title>Tetris DS</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/SuperMario64DS.jpg</image:loc>
-        <image:title>Super Mario 64 DS</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/MapleStoryDS.jpg</image:loc>
-        <image:title>MapleStory DS</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/CivilizationRevolution.jpg</image:loc>
-        <image:title>Sid Meier's Civilization Revolution (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/SimCityDS.jpg</image:loc>
-        <image:title>SimCity DS</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/NoraAndTheTimeStudio.jpg</image:loc>
-        <image:title>Nora and the Time Studio: The Witch of the Misty Forest (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/FullmetalAlchemistDualSympathy.jpg</image:loc>
-        <image:title>Fullmetal Alchemist: Dual Sympathy (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/CookieAndCream.jpg</image:loc>
-        <image:title>Cookie &amp; Cream (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/AvatarIntoTheInferno.jpg</image:loc>
-        <image:title>Avatar: The Last Airbender — Into the Inferno (NDS)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/zeldamc.jpg</image:loc>
-        <image:title>The Legend of Zelda: The Minish Cap Reborn (GBA)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/FireEmblem7.jpg</image:loc>
-        <image:title>Fire Emblem 7: The Blazing Blade (GBA)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/MetroidFusion.jpg</image:loc>
-        <image:title>Metroid Fusion (GBA)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/MegamanZero.jpg</image:loc>
-        <image:title>Megaman Zero (GBA)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/pokemonGB.jpg</image:loc>
-        <image:title>Pokémon Red, Blue &amp; Yellow (GB)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/ZeldaLinksAwakening.jpg</image:loc>
-        <image:title>The Legend of Zelda: Link's Awakening (GB)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/supermarioland.jpg</image:loc>
-        <image:title>Super Mario Land (GB)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/BugsBunny.jpg</image:loc>
-        <image:title>Bugs Bunny: The Crazy Castle (GB)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/Pok%C3%A9monGold.jpg</image:loc>
-        <image:title>Pokémon Gold та Pokémon Silver (GBC)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/MegaManX.jpg</image:loc>
-        <image:title>Mega Man X (SNES)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/Portal64.jpg</image:loc>
-        <image:title>Демейк Portal 64 (N64)</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/games/nes125.jpg</image:loc>
-        <image:title>Збірка з 125+ класичних ігор NES</image:title>
-      </image:image>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/zeldaocarinaoftime3d.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/mariokart7.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/ctgp7.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/zeldaalinkbetweenworlds.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/personaq2newcinemalabyrinth.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/highschooldxd.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/metroidsamusreturns.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/papermariostickerstar.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/cossackssurvivors.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/zeldamajorasmask3d.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/dragonquestxi.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/zeldatriforceheroes.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/kirbyplanetrobobot.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/supermario3dland.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/newsupermario-bros2.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/beyondthelabyrinth.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/resident.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/residentmer.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/luigismansion2.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/donkeykongcountryreturns3d.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/luigismansion.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/undertale.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/puzzleanddragonsz.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/taikonotatsujin.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/rivercityrivalshowdown.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/dokidokiliteratureclub.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/lichess3ds.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/lonefishing.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/gtachinatownwars.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/animalcrossingwildworld.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/zeldaspirittracks.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/zeldaphantomhourglass.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/metropoliscrime.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/phoenixwrightaceattorney.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/castlevaniadawnofsorrow.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/chronotrigger.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/radianthistoria.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/tomodachicollection.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/orcsandelves.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/etrianodyssey.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/castlevaniaorderofecclesia.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/ninjagaidendragonsword.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/advancewarsdualstrike.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/dementium2.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/cossackssurvivors.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/evangelionayanamiikuseikeikakuds.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/dementiumtheward.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/portrait-of-ruin.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/etrianodysseyii.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/neighboursfromhell.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/thedarkspire.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/tetrisds.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/supermario64ds.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/maplestoryds.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/civilizationrevolution.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/simcityds.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/noraandthetimestudio.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/fullmetalalchemistdualsympathy.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/cookieandcream.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/avatarintotheinferno.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/zeldamc.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/fireemblem7.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/metroidfusion.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/megamanzero.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/pokemongb.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/zeldalinksawakening.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/supermarioland.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/bugsbunny.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/pokemongold.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/megamanx.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/portal64.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/covers/nes125.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://n3ds-ua.github.io/guides.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/guides/proshivka.jpg</image:loc>
-        <image:title>Повний гайд із прошивки Nintendo 3DS</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/guides/games.jpg</image:loc>
-        <image:title>Як встановити ігри на Nintendo 3DS?</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/guides/nalash.jpg</image:loc>
-        <image:title>Повне налаштування та оновлення прошитої Nintendo 3DS</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/guides/online.jpg</image:loc>
-        <image:title>Онлайн на Nintendo 3DS: Повне налаштування Pretendo</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/guides/region.jpg</image:loc>
-        <image:title>Як змінити регіон на Nintendo 3DS!</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/guides/perenosSD.jpg</image:loc>
-        <image:title>Перенос Nintendo 3DS на нову SD карту!</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/guides/custominstall.jpg</image:loc>
-        <image:title>Як Швидко встановлювати ігри на Nintendo 3DS?</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/guides/hshop.jpg</image:loc>
-        <image:title>Як встановити hShop на Nintendo 3DS?</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/guides/acnl_online.jpg</image:loc>
-        <image:title>Як грати ОНЛАЙН у Animal Crossing New Leaf?</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/guides/pc-wifi.jpg</image:loc>
-        <image:title>Як передати файли на Nintendo 3DS через Wi-Fi (FTP)?</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/guides/apple-wifi.jpg</image:loc>
-        <image:title>Як передати файли з Apple на Nintendo 3DS (iOS)?</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://n3ds-ua.github.io/images/guides/android-wifi.jpg</image:loc>
-        <image:title>Як передавати файли з Android на Nintendo 3DS?</image:title>
-      </image:image>
+    <lastmod>2026-12-26</lastmod>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/guides/proshivka.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/guides/games.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/guides/nalash.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/guides/online.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/guides/region.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/guides/perenossd.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/guides/custominstall.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/guides/hshop.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/guides/acnl-online.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/guides/pc-wifi.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/guides/apple-wifi.webp</image:loc></image:image>
+    <image:image><image:loc>https://n3ds-ua.github.io/img/guides/android-wifi.webp</image:loc></image:image>
   </url>
 </urlset>

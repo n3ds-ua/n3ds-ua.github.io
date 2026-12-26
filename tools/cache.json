@@ -1,0 +1,563 @@
+{
+"img": {
+"images/games/AdvanceWarsDualStrike.jpg": {
+"c": "#9e4b39",
+"h": 502,
+"s": "advancewarsdualstrike",
+"src": "1575c5e7dd5996534844a31da69f5ffd",
+"w": 560
+},
+"images/games/AnimalCrossingWildWorld.jpg": {
+"c": "#9e722e",
+"h": 502,
+"s": "animalcrossingwildworld",
+"src": "f6b41100c59a5c8b98dcedce986899e3",
+"w": 560
+},
+"images/games/AvatarIntoTheInferno.jpg": {
+"c": "#9e3b2a",
+"h": 509,
+"s": "avatarintotheinferno",
+"src": "fb917e16d099431cef0f0af658eff6cc",
+"w": 560
+},
+"images/games/BeyondTheLabyrinth.jpg": {
+"c": "#275173",
+"h": 498,
+"s": "beyondthelabyrinth",
+"src": "dfdc96cd9b73d87c347f52f18d4a34c9",
+"w": 560
+},
+"images/games/BugsBunny.jpg": {
+"c": "#649e38",
+"h": 551,
+"s": "bugsbunny",
+"src": "50958b3ee9e149015cfe6b2da5c7a1d3",
+"w": 560
+},
+"images/games/CastlevaniaDawnofSorrow.jpg": {
+"c": "#2e3d73",
+"h": 508,
+"s": "castlevaniadawnofsorrow",
+"src": "a107ecf1d783d2e2e38c0f1fd85e960f",
+"w": 560
+},
+"images/games/CastlevaniaOrderofEcclesia.jpg": {
+"c": "#435a73",
+"h": 502,
+"s": "castlevaniaorderofecclesia",
+"src": "4ec46623bac0ead3903383c21a264e79",
+"w": 560
+},
+"images/games/ChronoTrigger.jpg": {
+"c": "#987c5b",
+"h": 505,
+"s": "chronotrigger",
+"src": "6e11c1552d1f5c72d9b20cbcd093f44c",
+"w": 560
+},
+"images/games/CivilizationRevolution.jpg": {
+"c": "#286d9e",
+"h": 507,
+"s": "civilizationrevolution",
+"src": "91b606d012ba4bfb1e7007f2b32ab5ab",
+"w": 560
+},
+"images/games/CookieAndCream.jpg": {
+"c": "#9e8029",
+"h": 503,
+"s": "cookieandcream",
+"src": "fe177949e4e1f16bf0f663f9847d5042",
+"w": 560
+},
+"images/games/CossacksSurvivors.jpg": {
+"c": "#285b9e",
+"h": 508,
+"s": "cossackssurvivors",
+"src": "21677cb6e3b84b404de1829fa49f90ab",
+"w": 560
+},
+"images/games/Dementium2.jpg": {
+"c": "#9e8a3a",
+"h": 511,
+"s": "dementium2",
+"src": "ed43d2d486f1144dd2b5b9f84e177c63",
+"w": 560
+},
+"images/games/DementiumTheWard.jpg": {
+"c": "#7d5731",
+"h": 503,
+"s": "dementiumtheward",
+"src": "d2cf7a31fed2e6968572f6a61dc33ebb",
+"w": 560
+},
+"images/games/DokiDokiLiteratureClub.jpg": {
+"c": "#9e798c",
+"h": 560,
+"s": "dokidokiliteratureclub",
+"src": "f4e0addee067111615bcdd440b10641c",
+"w": 560
+},
+"images/games/DonkeyKongCountryReturns3D.jpg": {
+"c": "#9e462f",
+"h": 497,
+"s": "donkeykongcountryreturns3d",
+"src": "bf736ac367ec85e9b791ed5aff70c985",
+"w": 560
+},
+"images/games/DragonQuestXI.jpg": {
+"c": "#9e764d",
+"h": 560,
+"s": "dragonquestxi",
+"src": "1ea8b8babbfdae3d327312f33bd6783d",
+"w": 560
+},
+"images/games/EtrianOdyssey.jpg": {
+"c": "#64839e",
+"h": 502,
+"s": "etrianodyssey",
+"src": "7eec4086f5e53a7e79f833ade19aff3c",
+"w": 560
+},
+"images/games/EtrianOdysseyII.jpg": {
+"c": "#9e6c3f",
+"h": 560,
+"s": "etrianodysseyii",
+"src": "5eeab045bf0be99dbebb80947f7fcbdc",
+"w": 560
+},
+"images/games/EvangelionAyanamiIkuseiKeikakuDS.jpg": {
+"c": "#9e3b29",
+"h": 560,
+"s": "evangelionayanamiikuseikeikakuds",
+"src": "970f1ec0bfe6645eae6ad18e5308317d",
+"w": 560
+},
+"images/games/FireEmblem7.jpg": {
+"c": "#9e713c",
+"h": 560,
+"s": "fireemblem7",
+"src": "0a23ae31d4120c11c07243cc7e7afd45",
+"w": 560
+},
+"images/games/FullmetalAlchemistDualSympathy.jpg": {
+"c": "#9e7950",
+"h": 519,
+"s": "fullmetalalchemistdualsympathy",
+"src": "9819ddaa8faa4b9e62f09abf03e95412",
+"w": 560
+},
+"images/games/GTAChinatownWars.jpg": {
+"c": "#9e7444",
+"h": 498,
+"s": "gtachinatownwars",
+"src": "0cc9223d20fb0168a8763d7290c63e25",
+"w": 560
+},
+"images/games/HighSchoolDxD.jpg": {
+"c": "#9e2833",
+"h": 497,
+"s": "highschooldxd",
+"src": "d0856dd3d863bc52ed20750e09e9069a",
+"w": 560
+},
+"images/games/KirbyPlanetRobobot.jpg": {
+"c": "#28339e",
+"h": 508,
+"s": "kirbyplanetrobobot",
+"src": "666e4db42bb04b571418d7f4bd60e0c7",
+"w": 560
+},
+"images/games/Lichess3ds.jpg": {
+"c": "#2a5a95",
+"h": 512,
+"s": "lichess3ds",
+"src": "d0a512dcc089b8874dce518fa7dc660b",
+"w": 560
+},
+"images/games/LoneFishing.jpg": {
+"c": "#9e7d59",
+"h": 497,
+"s": "lonefishing",
+"src": "2eaca55c75bdde71298c6c0ff880342d",
+"w": 560
+},
+"images/games/LuigisMansion.jpg": {
+"c": "#587997",
+"h": 512,
+"s": "luigismansion",
+"src": "2b1881867d545756bf6683e1209f6912",
+"w": 560
+},
+"images/games/LuigisMansion2.jpg": {
+"c": "#6e9e3b",
+"h": 496,
+"s": "luigismansion2",
+"src": "feb7d3ba8820ff1612ae191709ec5a52",
+"w": 560
+},
+"images/games/MapleStoryDS.jpg": {
+"c": "#9e4639",
+"h": 501,
+"s": "maplestoryds",
+"src": "f311b4e5594cc64c685ad93a3a2b7f0d",
+"w": 560
+},
+"images/games/MegaManX.jpg": {
+"c": "#3d669e",
+"h": 394,
+"s": "megamanx",
+"src": "174c23d9db71065020031dd9e273df81",
+"w": 560
+},
+"images/games/MegamanZero.jpg": {
+"c": "#285b9e",
+"h": 500,
+"s": "megamanzero",
+"src": "5a1b04206df92c1bd0188955f835f695",
+"w": 560
+},
+"images/games/MetroidFusion.jpg": {
+"c": "#2d5480",
+"h": 558,
+"s": "metroidfusion",
+"src": "4c27dea17a223cb292068ca5adfb5643",
+"w": 560
+},
+"images/games/MetroidSamusReturns.jpg": {
+"c": "#7c4436",
+"h": 512,
+"s": "metroidsamusreturns",
+"src": "5f62a2c6f12970584ae7ff026be31eb9",
+"w": 560
+},
+"images/games/MetropolisCrime.jpg": {
+"c": "#9e733d",
+"h": 512,
+"s": "metropoliscrime",
+"src": "6be47c7c9a6c4ac478a80685c579185e",
+"w": 560
+},
+"images/games/NeighboursFromHell.jpg": {
+"c": "#9e6c28",
+"h": 500,
+"s": "neighboursfromhell",
+"src": "03617c52d384e19f2364ea71c67cefc7",
+"w": 560
+},
+"images/games/NewSuperMario Bros2.jpg": {
+"c": "#9e8428",
+"h": 280,
+"s": "newsupermario-bros2",
+"src": "dc9675f0609ca5c432cf63bba00bdd6c",
+"w": 560
+},
+"images/games/NinjaGaidenDragonSword.jpg": {
+"c": "#9e3528",
+"h": 501,
+"s": "ninjagaidendragonsword",
+"src": "055cbd2e1d75cfb7521f3f1d40d0ada0",
+"w": 560
+},
+"images/games/NoraAndTheTimeStudio.jpg": {
+"c": "#9e7042",
+"h": 499,
+"s": "noraandthetimestudio",
+"src": "0b89b91c6cb91aa5c906e57d2d0b891d",
+"w": 560
+},
+"images/games/OrcsAndElves.jpg": {
+"c": "#734c29",
+"h": 498,
+"s": "orcsandelves",
+"src": "584f451b4e2f496f9bf7d49ba1a5a296",
+"w": 560
+},
+"images/games/PaperMarioStickerStar.jpg": {
+"c": "#28869e",
+"h": 560,
+"s": "papermariostickerstar",
+"src": "a62f50a874f856323cbfabdb90618e86",
+"w": 560
+},
+"images/games/PersonaQ2NewCinemaLabyrinth.jpg": {
+"c": "#327a8b",
+"h": 512,
+"s": "personaq2newcinemalabyrinth",
+"src": "a2025f71044b221c9e4f9e63057391fa",
+"w": 560
+},
+"images/games/PhoenixWrightAceAttorney.jpg": {
+"c": "#9e6755",
+"h": 504,
+"s": "phoenixwrightaceattorney",
+"src": "0fc863b5c343e353ad0d49e43195d5b2",
+"w": 560
+},
+"images/games/PokémonGold.jpg": {
+"c": "#446b9e",
+"h": 504,
+"s": "pokemongold",
+"src": "e07b990a4ea7178b7936122df89ae54e",
+"w": 560
+},
+"images/games/Portal64.jpg": {
+"c": "#9e282d",
+"h": 315,
+"s": "portal64",
+"src": "fc4d2fdd1aedcb0b2fa27c7fca50f2db",
+"w": 560
+},
+"images/games/Portrait_of_Ruin.jpg": {
+"c": "#9e6730",
+"h": 510,
+"s": "portrait-of-ruin",
+"src": "b3fceae39903add157d7c59fa3555b43",
+"w": 560
+},
+"images/games/PuzzleAndDragonsZ.jpg": {
+"c": "#9e6d36",
+"h": 512,
+"s": "puzzleanddragonsz",
+"src": "a53cb1d91d6631e61f1c7d489240f466",
+"w": 560
+},
+"images/games/RadiantHistoria.jpg": {
+"c": "#889b9e",
+"h": 502,
+"s": "radianthistoria",
+"src": "c884c3746f81bd75c23c46a2f72bcbcf",
+"w": 560
+},
+"images/games/RiverCityRivalShowdown.jpg": {
+"c": "#9e763e",
+"h": 498,
+"s": "rivercityrivalshowdown",
+"src": "97f9e3948f4558257a1daa020705fde3",
+"w": 560
+},
+"images/games/SimCityDS.jpg": {
+"c": "#9e6c28",
+"h": 491,
+"s": "simcityds",
+"src": "1c47a6adc95377978f4371f897aec488",
+"w": 560
+},
+"images/games/SuperMario3DLand.jpg": {
+"c": "#9e8628",
+"h": 504,
+"s": "supermario3dland",
+"src": "ff4b3ef97decf856bb1605ddebdb87aa",
+"w": 560
+},
+"images/games/SuperMario64DS.jpg": {
+"c": "#374d96",
+"h": 498,
+"s": "supermario64ds",
+"src": "f6d839e57051358cb034eb967e28329b",
+"w": 560
+},
+"images/games/TaikoNoTatsujin.jpg": {
+"c": "#9e3c2a",
+"h": 508,
+"s": "taikonotatsujin",
+"src": "23e2ddbc4f4604f2f9f9db6c77a5ee7b",
+"w": 560
+},
+"images/games/TetrisDS.jpg": {
+"c": "#28469e",
+"h": 507,
+"s": "tetrisds",
+"src": "2d39c513f16a064c66173a79c1620968",
+"w": 560
+},
+"images/games/TheDarkSpire.jpg": {
+"c": "#735e31",
+"h": 496,
+"s": "thedarkspire",
+"src": "c4efa072dd2d2a7c06059ffa5d9a3feb",
+"w": 560
+},
+"images/games/TomodachiCollection.jpg": {
+"c": "#9e4a3b",
+"h": 501,
+"s": "tomodachicollection",
+"src": "69f58ceb6f9580793c43d933744e5992",
+"w": 560
+},
+"images/games/Undertale.jpg": {
+"c": "#958731",
+"h": 503,
+"s": "undertale",
+"src": "3932fa8a6bb58f86786a0eaa6eea8a3f",
+"w": 560
+},
+"images/games/ZeldaALinkBetweenWorlds.jpg": {
+"c": "#9e4742",
+"h": 560,
+"s": "zeldaalinkbetweenworlds",
+"src": "7ba604a6b5cbaa784f2922a7e060237d",
+"w": 560
+},
+"images/games/ZeldaLinksAwakening.jpg": {
+"c": "#819e6d",
+"h": 502,
+"s": "zeldalinksawakening",
+"src": "52e9a1ccb0b4ae7a72b7f009c6d0cfe8",
+"w": 560
+},
+"images/games/ZeldaMajorasMask3D.jpg": {
+"c": "#4d419e",
+"h": 497,
+"s": "zeldamajorasmask3d",
+"src": "03844cd5772e10bfa8a6505f027deeae",
+"w": 560
+},
+"images/games/ZeldaOcarinaOfTime3D.jpg": {
+"c": "#5c8d23",
+"h": 501,
+"s": "zeldaocarinaoftime3d",
+"src": "5e0825ff7f7048575d1c23eb27dba00c",
+"w": 560
+},
+"images/games/ZeldaPhantomHourglass.jpg": {
+"c": "#2c7f9e",
+"h": 510,
+"s": "zeldaphantomhourglass",
+"src": "dde6fda38e6ee84e3ff3c07ad74491fe",
+"w": 560
+},
+"images/games/ZeldaSpiritTracks.jpg": {
+"c": "#9e6e3b",
+"h": 560,
+"s": "zeldaspirittracks",
+"src": "477cd30d8f9743d80ba4f61fb242a2c5",
+"w": 560
+},
+"images/games/ZeldaTriForceHeroes.jpg": {
+"c": "#9e4533",
+"h": 512,
+"s": "zeldatriforceheroes",
+"src": "6df7c7ee82845804a70a6f015fd1f1a5",
+"w": 560
+},
+"images/games/ctgp7.png": {
+"c": "#9e6a2c",
+"h": 336,
+"s": "ctgp7",
+"src": "7b2539cf0ca27fd491d97f1e0946423c",
+"w": 560
+},
+"images/games/mariokart7.jpg": {
+"c": "#9e353a",
+"h": 499,
+"s": "mariokart7",
+"src": "f3c0303ac35c031ba1dccec0f803e381",
+"w": 560
+},
+"images/games/nes125.jpg": {
+"c": "#2d4281",
+"h": 384,
+"s": "nes125",
+"src": "7e13da50fe62ad592167e7e9baf55a06",
+"w": 560
+},
+"images/games/pokemonGB.jpg": {
+"c": "#9e8b28",
+"h": 515,
+"s": "pokemongb",
+"src": "08fabb035f143b505c7db39cbc83a7fb",
+"w": 560
+},
+"images/games/resident.png": {
+"c": "#1d4d73",
+"h": 792,
+"s": "resident",
+"src": "1b6c411af3fb02848c0d5f0f7f62428d",
+"w": 560
+},
+"images/games/residentmer.jpg": {
+"c": "#8a382e",
+"h": 840,
+"s": "residentmer",
+"src": "69f4618d1b0cd66fcf2558895ef670c9",
+"w": 560
+},
+"images/games/supermarioland.jpg": {
+"c": "#253196",
+"h": 840,
+"s": "supermarioland",
+"src": "9dbf6094b1ccc36155b23fdec866ea26",
+"w": 560
+},
+"images/games/zeldamc.jpg": {
+"c": "#1d7346",
+"h": 808,
+"s": "zeldamc",
+"src": "a16a2bb4aaacd9727216b3334d25bd6d",
+"w": 560
+},
+"images/guides/acnl_online.jpg": {
+"s": "acnl-online",
+"src": "8b0778affb501de2b8b582b504051268"
+},
+"images/guides/android-wifi.jpg": {
+"s": "android-wifi",
+"src": "20602fb816e1142f07e6ce47667e4019"
+},
+"images/guides/apple-wifi.jpg": {
+"s": "apple-wifi",
+"src": "a693a3748793688758b7b053f5443b80"
+},
+"images/guides/custominstall.jpg": {
+"s": "custominstall",
+"src": "5287b7915ac743eff62c0aa9f093752e"
+},
+"images/guides/games.jpg": {
+"s": "games",
+"src": "a4a2d2aa27dc5430baccd3c7b95766ca"
+},
+"images/guides/hshop.jpg": {
+"s": "hshop",
+"src": "bbdd019b10cde44a15ad98db6fef7c0a"
+},
+"images/guides/nalash.jpg": {
+"s": "nalash",
+"src": "9c71eb89af386b86cb5aed8235139c53"
+},
+"images/guides/online.jpg": {
+"s": "online",
+"src": "480dd3092f27e8e0de4a4f1abd8394f0"
+},
+"images/guides/pc-wifi.jpg": {
+"s": "pc-wifi",
+"src": "3d1c91ed3f35761696762303c882629b"
+},
+"images/guides/perenosSD.jpg": {
+"s": "perenossd",
+"src": "646c028d1c90176dfd3cf0db96b60e32"
+},
+"images/guides/proshivka.jpg": {
+"s": "proshivka",
+"src": "ef989f670d93e2386a941c3b97ad6e59"
+},
+"images/guides/region.jpg": {
+"s": "region",
+"src": "fc28be0c6c50d73ea8bb4764e58f0ec7"
+}
+},
+"page": {
+"games.html": {
+"d": "2026-12-26",
+"h": "6901eb7e304c11b0cd037df8ca8bee0f"
+},
+"guides.html": {
+"d": "2026-12-26",
+"h": "ca2104d813bb02605c10ea8c03e6b0ba"
+},
+"index.html": {
+"d": "2026-12-26",
+"h": "1caf16c4227fe2c0986b28bf66c07171"
+}
+}
+}
