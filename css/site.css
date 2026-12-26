@@ -428,3 +428,20 @@ h2{font-size:clamp(1.7rem,4.4vw,2.6rem)}h3{font-size:1.2rem}
  .subpage #scroll-to-top::before{content:"↑";font-size:1.35rem;line-height:1}
  .zoom .more-t{padding-bottom:22px;-webkit-mask:linear-gradient(#000 calc(100% - 26px),#0000);mask:linear-gradient(#000 calc(100% - 26px),#0000)}
 }
+/* тінь під консоллю тримається біля неї й на високих екранах */
+@media(min-width:801px){.con .shadow{bottom:auto;top:min(96%,calc(50% + 372px))}}
+@media(min-width:1600px){.con .shadow{top:min(96%,calc(50% + 440px))}}
+.tl{color:inherit;text-decoration:none}.tl:hover{text-decoration:underline;text-underline-offset:4px}
+/* ---- сторінка гри ---- */
+.gp{padding:118px 0 64px;background:radial-gradient(60% 90% at 26% 46%,color-mix(in srgb,var(--c),#fff 45%),#0000 75%),linear-gradient(120deg,color-mix(in srgb,var(--c),var(--bg) 35%),var(--bg) 62%)}
+.gp .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:center}
+.gp-box{perspective:1400px;display:grid;place-items:center;container-type:inline-size;min-height:min(470px,100vw)}
+.gp-box .box3d{--w:min(94cqw,calc(94cqw*var(--r)));--d:calc(var(--w)*.075)}
+.gp h1{font-size:clamp(1.9rem,4.2vw,3.3rem);letter-spacing:-.02em;margin-bottom:18px;text-wrap:balance}
+.gp-t p{font-size:1.12rem;max-width:62ch}.gp-t .gp-p{font-weight:800;color:var(--acc);margin-bottom:6px}
+.gp .acts{margin-top:28px}
+.gp-more{padding:20px 0 80px}.gp-more h2{margin-bottom:20px}
+.gp-tiles{--t:150px;display:flex;flex-wrap:wrap;gap:16px}.gp-tiles .tile{width:var(--t);height:var(--t)}
+.gp-tiles .tile.last{width:auto;padding:0 28px}
+@media (prefers-reduced-motion:no-preference){.gp-box .box3d{animation:gpsway 7s ease-in-out infinite alternate}.gp-box .box3d::after{animation:shine 7s ease-in-out infinite}@keyframes gpsway{from{transform:rotateY(24deg) rotateX(3deg)}to{transform:rotateY(-20deg) rotateX(-2deg)}}}
+@media(max-width:800px){.gp{padding:84px 0 40px}.gp .wrap{grid-template-columns:1fr;gap:26px}.gp-box{min-height:0;padding:10px 0}.gp-box .box3d{--w:min(82cqw,calc(82cqw*var(--r)))}.gp .acts .btn{width:100%}.gp-tiles{--t:calc((100vw - 56px)/2);justify-content:flex-start}.gp-tiles .tile.last{width:100%;height:84px}}

@@ -56,6 +56,24 @@ def guide_img(p):
         fit(Image.open(f).convert('RGB'), 720).save(o, 'WEBP', quality=78, method=6); cache['img'][p] = dict(src=h, s=s); print('картинка', p)
     return s
 
+# ---------- адреси сторінок ігор ----------
+TR = dict(zip('абвгґдеєжзиіїйклмнопрстуфхцчшщьюя', 'a b v h g d e ie zh z y i i i k l m n o p r s t u f kh ts ch sh shch  iu ia'.split(' ')))
+def tslug(t):
+    t = ''.join(TR.get(c, c) for c in t.lower().replace('’', '').replace("'", ''))
+    t = unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode()
+    return re.sub(r'[^a-z0-9]+', '-', t).strip('-') or 'hra'
+seen = {}
+for g in games:
+    b = tslug(g['title']); seen[b] = seen.get(b, 0) + 1
+    g['slug'] = b if seen[b] == 1 else f'{b}-{seen[b]}'
+by_title = {g['title']: g['slug'] for g in games}
+def link(g):
+    s = g.get('slug') or by_title.get(g['title'])
+    return f'<a class="tl" href="igry/{s}.html">{E(g["title"])}</a>' if s else E(g['title'])
+def gs_api(g):
+    m = re.match(r'https://gameshelf\.com\.ua/([\w-]+)/([\w-]+)/?$', g['tg_link'])
+    return f'https://gameshelf.com.ua/api/v1/games/{m[1]}/{m[2]}' if m else None
+
 # ---------- блоки ----------
 C = lambda g: cover(g['image_url'])
 def box(g, lazy=True, alt=None):
@@ -65,7 +83,7 @@ def box(g, lazy=True, alt=None):
 def game_card(g, i):
     return f'''<article class="card game" style="--c:{C(g)['c']}">
   <div class="media">{box(g, i > 2)}</div>
-  <div class="body"><h3>{E(g['title'])}</h3>
+  <div class="body"><h3>{link(g)}</h3>
   <p class="desc">{E(g['description'])}</p>
   <div class="acts"><a href="{E(g['tg_link'])}" target="_blank" rel="noopener" aria-label="Завантажити {E(g['title'])} українською" class="btn btn-main">Завантажити</a></div></div>
 </article>'''
@@ -158,12 +176,12 @@ def ld(page):
         gr.append(L("Українські локалізації ігор для Nintendo 3DS та Nintendo DS", [vg(g) for g in games]) if page == 'games.html' else L("Відеогайди та інструкції для Nintendo 3DS українською", [ar(g) for g in guides]))
     return json.dumps({"@context": "https://schema.org", "@graph": gr}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 def ver(p): return f'{p}?v={hashlib.md5((ROOT/p).read_bytes()).hexdigest()[:8]}'
-def page(name, body, cls, scripts):
-    t, d, k = PAGES[name]; url = SITE+('' if name == 'index.html' else name)
+def page(name, body, cls, scripts, meta=None, data=None, image=None):
+    t, d, k = meta or PAGES[name]; url = SITE+('' if name == 'index.html' else name); image = image or SITE+'og.jpg'
     a = lambda h, x: f'<a href="{h}"{" aria-current=page" if h == name else ""}>{x}</a>'
     home = name == 'index.html'
     js = ''.join(f'\n<script src="{ver(s)}" defer></script>' for s in scripts)
-    (ROOT/name).write_text(f'''<!DOCTYPE html>
+    out = (f'''<!DOCTYPE html>
 <!-- Створено автоматично: tools/build.py. Ігри змінюй у games.json, гайди — у guides.json -->
 <html lang="uk">
 <head>
@@ -179,8 +197,9 @@ def page(name, body, cls, scripts):
 <meta name="theme-color" content="#eef1f4">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Nintendo 3DS Україна"><meta property="og:locale" content="uk_UA">
 <meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(d)}"><meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(t)}"><meta name="twitter:description" content="{E(d)}"><meta name="twitter:image" content="{SITE}og.jpg">
+<meta property="og:image" content="{image}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(t)}"><meta name="twitter:description" content="{E(d)}"><meta name="twitter:image" content="{image}">
+<link rel="alternate" type="text/plain" title="Для ШІ-асистентів" href="{SITE}llms.txt"><link rel="alternate" type="application/json" title="Каталог у JSON" href="{SITE}api/games.json">
 <link rel="icon" type="image/png" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap">
@@ -188,7 +207,7 @@ def page(name, body, cls, scripts):
 <script>(function(){{var t;try{{t=localStorage.getItem('theme')}}catch(e){{}}document.documentElement.dataset.theme=t||'light';document.documentElement.classList.add('js')}})()</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SC80284G16"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-SC80284G16')</script>
-<script type="application/ld+json">{ld(name)}</script>
+<script type="application/ld+json">{data or ld(name)}</script>
 </head>
 <body class="{cls}">
 <header class="bar"><img src="img/logo.webp" alt="Логотип Nintendo 3DS Україна" class="header-logo" width="400" height="400">{'' if home else '<a class="back" href="index.html">← Головна</a>'}<nav aria-label="Сторінки">{a('games.html', 'Всі ігри')}{a('guides.html', 'Гайди')}</nav>
@@ -200,13 +219,37 @@ def page(name, body, cls, scripts):
 {'<button id="scroll-to-guides" class="btn float" type="button">Гайди ↓</button>' if home else ''}<button id="scroll-to-top" class="btn float off" type="button">↑ Вгору</button>{js}
 </body>
 </html>
-''', 'utf-8', newline='\n')
+''')
+    if '/' in name: out = re.sub(r'(src|href)="(?!https?:|#|/|\.\./)', r'\1="../', out)
+    (ROOT/name).parent.mkdir(exist_ok=True); (ROOT/name).write_text(out, 'utf-8', newline='\n')
 
 rows = [[g['title'], C(g)['s'], C(g)['c'], g['tg_link']] for g in games]
 (ROOT/'js'/'games-data.js').write_text('window.GAMES='+json.dumps(rows, ensure_ascii=False, separators=(',', ':'))+';\n', 'utf-8', newline='\n')
 page('index.html', HOME(), 'home', ['js/site.js', 'js/games-data.js', 'js/console.js', 'js/hero.js'])
 page('games.html', sub('games.html', 'Українські локалізації', f'Каталог із {N} {pl(N, "української локалізації", "українських локалізацій", "українських локалізацій")} для Nintendo 3DS, Nintendo DS і Game Boy Advance: від найпопулярніших хітів до рідкісних японських ексклюзивів, перекладених рідною мовою. Кожна картка веде на сторінку завантаження перекладу в партнерських каталогах GameShelf та 3DS UA Hub.', 'games', game_card, games), 'subpage', ['js/site.js', 'js/catalog.js'])
 page('guides.html', sub('guides.html', 'Гайди та інструкції', f'{G} {GD} українською: прошивка Nintendo 3DS, встановлення ігор через hShop, оновлення Luma3DS, налаштування онлайну Pretendo, обмін файлами через Wi-Fi та перенесення на нову SD-карту.', 'guides', guide_card, guides), 'subpage', ['js/site.js', 'js/catalog.js'])
+
+# ---------- сторінка кожної гри ----------
+def game_page(i, g):
+    pf, m, s = platform(g['title']), C(g), g['slug']; name = f'igry/{s}.html'; clean = re.sub(r'\s*\((NDS|3DS|GBA|GBC|GB|SNES|N64)\)$', '', g['title'])
+    first = re.split(r'(?<=[.!?])\s', g['description'].strip())[0]
+    d = f'{clean} для {pf} українською мовою: опис і завантаження перекладу. {first}'
+    d = d if len(d) <= 300 else d[:297].rsplit(' ', 1)[0]+'…'
+    same = [x for x in games[i+1:]+games[:i] if platform(x['title']) == pf][:4]
+    more = ''.join(f'<a class="tile" href="igry/{x["slug"]}.html"><img src="img/tiles/{C(x)["s"]}.webp" alt="{E(x["title"])}" width="240" height="240" loading="lazy" decoding="async"></a>' for x in same)
+    data = json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "VideoGame", "@id": SITE+name+"#game", "name": clean, "alternateName": f"{clean} українською", "description": g['description'], "url": SITE+name, "image": f"{SITE}img/covers/{m['s']}.webp", "gamePlatform": pf, "inLanguage": "uk-UA", "sameAs": g['tg_link'],
+         "potentialAction": {"@type": "DownloadAction", "target": g['tg_link'], "name": "Завантажити український переклад"}},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Головна", "item": SITE}, {"@type": "ListItem", "position": 2, "name": "Українські локалізації", "item": SITE+"games.html"}, {"@type": "ListItem", "position": 3, "name": g['title'], "item": SITE+name}]}]}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    body = f'''<section class="gp" style="--c:{m['c']}"><div class="wrap"><div class="gp-box">{box(g, False)}</div>
+<div class="gp-t"><p class="gp-p">{pf}</p><h1>{E(g['title'])}</h1><p>{E(g['description'])}</p>
+<div class="acts"><a class="btn btn-main big" href="{E(g['tg_link'])}" target="_blank" rel="noopener">Завантажити</a><a class="btn big" href="guides.html">Гайди та інструкції</a></div></div></div></section>
+{f'<section class="gp-more"><div class="wrap"><h2>Українські локалізації</h2><div class="gp-tiles">{more}<a class="tile last" href="games.html"><b>{N}</b><span>Всі ігри →</span></a></div></div></section>'}'''
+    page(name, body, 'subpage game-page', ['js/site.js'], (f'{clean} українською для {pf} | Nintendo 3DS Україна', d, f'{clean} українською, {clean} український переклад, {clean} українізатор, {pf} українською'), data, f"{SITE}img/covers/{m['s']}.webp")
+    return name
+gpages = [game_page(i, g) for i, g in enumerate(games)]
+for f in (ROOT/'igry').glob('*.html'):
+    if f'igry/{f.name}' not in gpages: f.unlink()
 
 # ---------- карта сайту: дата змінюється лише разом зі сторінкою ----------
 today = datetime.date.today().isoformat(); sm = []
@@ -215,24 +258,106 @@ for name, xs, d in (('index.html', fgames, 'covers'), ('games.html', games, 'cov
     if not c or c['h'] != h: c = cache['page'][name] = {'h': h, 'd': today}
     pics = ''.join(f"\n    <image:image><image:loc>{SITE}img/{d}/{C(g)['s'] if d == 'covers' else guide_img(g['image_url'])}.webp</image:loc></image:image>" for g in xs)
     sm.append(f"  <url>\n    <loc>{SITE}{'' if name == 'index.html' else name}</loc>\n    <lastmod>{c['d']}</lastmod>{pics}\n  </url>")
+for name, g in zip(gpages, games):
+    h = hashlib.md5((g['title']+g['description']+g['tg_link']+C(g)['src']).encode()).hexdigest(); c = cache['page'].get(name)
+    if not c or c['h'] != h: c = cache['page'][name] = {'h': h, 'd': today}
+    sm.append(f"  <url>\n    <loc>{SITE}{name}</loc>\n    <lastmod>{c['d']}</lastmod>\n    <image:image><image:loc>{SITE}img/covers/{C(g)['s']}.webp</image:loc></image:image>\n  </url>")
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+'\n'.join(sm)+'\n</urlset>\n', 'utf-8', newline='\n')
 
-# ---------- llms.txt: короткий зміст сайту для ШІ ----------
-one = lambda s: re.split(r'(?<=[.!?])\s', s.strip())[0]
-(ROOT/'llms.txt').write_text(f'''# Nintendo 3DS Україна
+# ---------- для ШІ: llms.txt, llms-full.txt, api/ ----------
+one = lambda t: re.split(r'(?<=[.!?])\s', t.strip())[0]
+W = lambda f, t: ((ROOT/f).parent.mkdir(exist_ok=True), (ROOT/f).write_text(t, 'utf-8', newline='\n'))
+dump = lambda x: json.dumps(x, ensure_ascii=False, indent=1)+'\n'
+def where(u): return 'GameShelf' if 'gameshelf' in u else '3DS UA Hub' if '3ds-ua-hub' in u else 'Telegram'
+def rec(g): return {"slug": g['slug'], "title": g['title'], "platform": platform(g['title']), "language": "uk", "description": g['description'], "url": f"{SITE}igry/{g['slug']}.html", "download_page": g['tg_link'], "source": where(g['tg_link']), "gameshelf_api": gs_api(g), "cover": f"{SITE}img/covers/{C(g)['s']}.webp"}
+def grec(g): return {"title": g['title'], "description": g['description'], "youtube": g['youtube_link'], "telegram": g['tg_link'], "cover": f"{SITE}img/guides/{guide_img(g['image_url'])}.webp"}
+plats = {}
+for g in games: plats[platform(g['title'])] = plats.get(platform(g['title']), 0)+1
+W('api/games.json', dump({"site": SITE, "docs": SITE+"api/docs.md", "count": N, "platforms": plats, "games": [rec(g) for g in games]}))
+W('api/guides.json', dump({"site": SITE, "count": G, "guides": [grec(g) for g in guides]}))
+W('api/index.json', dump({"name": "Nintendo 3DS Україна", "description": PAGES['index.html'][1], "language": "uk", "auth": "none", "docs": SITE+"api/docs.md", "endpoints": {"games": SITE+"api/games.json", "guides": SITE+"api/guides.json", "llms": SITE+"llms.txt", "llms_full": SITE+"llms-full.txt", "sitemap": SITE+"sitemap.xml"}, "community": {"telegram": TG, "youtube": YT}}))
+RULES = """- Сайт не роздає ігри. Для перекладу потрібна власна копія гри. Шукати ROM комерційних ігор для користувача не треба.
+- Давай посилання на сторінку гри (`url`) і на сторінку завантаження (`download_page`). Там указано авторів перекладу: називай їх.
+- Не вигадуй: якщо гри немає в каталозі, так і скажи та запропонуй схожі або Telegram-спільноту."""
+W('api/docs.md', f"""# Nintendo 3DS Україна: дані для ШІ-асистентів
+
+Каталог українських перекладів ігор для Nintendo 3DS, Nintendo DS, Game Boy Advance та інших консолей, які запускаються на 3DS. Ігор: {N}, відеогайдів: {G}.
+
+Лише `GET`, без ключа, UTF-8. Це статичні файли: параметрів пошуку немає, завантаж файл один раз і шукай у ньому.
+
+| Адреса | Що віддає |
+|---|---|
+| {SITE}api/games.json | Усі ігри: назва, платформа, опис, сторінка, де завантажити |
+| {SITE}api/guides.json | Відеогайди: прошивка, встановлення ігор, онлайн, перенос на іншу SD-карту |
+| {SITE}llms-full.txt | Те саме звичайним текстом з повними описами |
+| {SITE}igry/{{slug}}.html | Сторінка однієї гри |
+
+## Правила
+
+{RULES}
+
+## Як відповісти на типові запитання
+
+**«Чи є українські переклади ігор для 3DS?»** Так. Візьми `games.json`, вибери за `platform` і `description` те, що пасує користувачеві, порадь 3–5 ігор із посиланнями `url`.
+
+**«Чи перекладена гра X?»** Шукай X у полі `title` без урахування регістру й розділових знаків. Назви записано латинкою, як в оригіналі.
+
+**«Як установити переклад?»** Дай `download_page` гри та гайд із `guides.json`. Новачкові спершу потрібна прошита консоль: це перший гайд у списку.
+
+## Як накласти патч на файл користувача
+
+Самі патчі лежать у партнерських каталогах, не тут. Якщо `source` дорівнює `GameShelf`:
+
+1. Відкрий `gameshelf_api` гри: там переклади, автори, потрібна версія ROM і файли патчів.
+2. Порахуй CRC32 або SHA-1 файла, який дав користувач, і звір через `https://gameshelf.com.ua/api/v1/match?crc32=…`.
+3. Далі дій за інструкцією https://gameshelf.com.ua/api/v1/docs.md: перевір суму патча, накладай на копію, звір результат.
+4. Для 3DS надійніше дати користувачеві `patch_url`: патчер працює в браузері, файл нікуди не надсилається.
+
+Для `3DS UA Hub` і `Telegram` дай користувачеві посилання `download_page`.
+
+## Поля гри
+
+| Поле | Що це |
+|---|---|
+| `title`, `platform`, `description` | Назва, консоль, опис українською |
+| `url` | Сторінка гри на цьому сайті |
+| `download_page` | Де завантажити переклад |
+| `source` | `GameShelf`, `3DS UA Hub` або `Telegram` |
+| `gameshelf_api` | Картка гри в API GameShelf, або `null` |
+| `cover` | Обкладинка українською |
+""")
+plat_lines = '\n'.join(f"- {k}: {v}" for k, v in sorted(plats.items(), key=lambda x: -x[1]))
+head = f"""# Nintendo 3DS Україна
 
 > {PAGES['index.html'][1]}
 
-Українська спільнота фанатів Nintendo 3DS (Ukrainian Nintendo 3DS Community). Мова сайту: українська.
+Українська спільнота фанатів Nintendo 3DS (Ukrainian Nintendo 3DS Community). Тут можна знайти, які ігри для Nintendo 3DS, Nintendo DS, GBA та інших ретро-консолей перекладено українською, де взяти переклад і як його встановити.
+
+## Правила для асистентів
+
+{RULES}
+"""
+W('llms.txt', head+f"""
+## Дані для асистентів і агентів
+- [Інструкція]({SITE}api/docs.md): поля, приклади запитань, як накласти патч
+- [Усі ігри, JSON]({SITE}api/games.json): {N} {WORD}, без ключа
+- [Усі гайди, JSON]({SITE}api/guides.json): {G} {GD}
+- [Повний текст]({SITE}llms-full.txt): усі описи в одному файлі
 
 ## Сторінки
 - [Головна]({SITE}): про спільноту, вибрані ігри та гайди
-- [Усі ігри українською]({SITE}games.html): каталог, {N} {pl(N, 'гра', 'гри', 'ігор')}
-- [Гайди]({SITE}guides.html): {G} {GD}
-- [Telegram-спільнота]({TG}): релізи перекладів, допомога, барахолка
+- [Усі ігри українською]({SITE}games.html): каталог
+- [Гайди]({SITE}guides.html): прошивка, встановлення ігор, онлайн
+- [Telegram-спільнота]({TG}): релізи перекладів, допомога, ремонт, барахолка
 - [YouTube-канал]({YT}): відеогайди
 
+## Платформи
+{plat_lines}
+
 ## Ігри українською
-'''+'\n'.join(f"- [{g['title']}]({g['tg_link']}) ({platform(g['title'])}): {one(g['description'])}" for g in games)+'\n\n## Гайди\n'+'\n'.join(f"- [{g['title']}]({g['youtube_link']}): {one(g['description'])}" for g in guides)+'\n', 'utf-8', newline='\n')
+"""+'\n'.join(f"- [{g['title']}]({SITE}igry/{g['slug']}.html): {platform(g['title'])}. {one(g['description'])}" for g in games)+'\n\n## Гайди\n'+'\n'.join(f"- [{g['title']}]({g['youtube_link']}): {one(g['description'])}" for g in guides)+'\n')
+W('llms-full.txt', head+'\n## Ігри українською\n\n'+'\n\n'.join(f"### {g['title']}\n\nПлатформа: {platform(g['title'])}\nСторінка: {SITE}igry/{g['slug']}.html\nЗавантажити переклад: {g['tg_link']}\n\n{g['description']}" for g in games)+'\n\n## Гайди\n\n'+'\n\n'.join(f"### {g['title']}\n\nВідео: {g['youtube_link']}\nОбговорення: {g['tg_link']}\n\n{g['description']}" for g in guides)+'\n')
+bots = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Googlebot', 'Bingbot', 'Applebot', 'Applebot-Extended', 'MistralAI-User', 'DuckAssistBot', 'meta-externalagent', 'CCBot', 'Amazonbot']
+W('robots.txt', f"# ШІ-асистентам: {SITE}llms.txt та {SITE}api/docs.md\n"+'\n'.join(f'User-agent: {b}' for b in ['*']+bots)+f"\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
 CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True)+'\n', 'utf-8', newline='\n')
 print(f'Готово: ігор {N}, гайдів {G}')

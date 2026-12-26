@@ -1,12 +1,12 @@
 /* Спільна логіка: звуки 3DS, теми, пасхалка, згортання описів, кнопки прокрутки */
 (() => {
-const root = document.documentElement, $ = s => document.querySelector(s);
+const base = new URL('..', document.currentScript.src).href, root = document.documentElement, $ = s => document.querySelector(s);
 const store = { get(k, s = localStorage) { try { return s.getItem(k) } catch { return null } }, set(k, v, s = localStorage) { try { s.setItem(k, v) } catch {} } };
 
 // звуки вантажаться лише після першого дотику
 const files = { hover: 'SE_CTR_HOME_ICON_TOUCH', click: 'SE_CTR_MYMENU_DECIDE', folder: 'SE_CTR_HOME_OPEN_FOLDER' }, snd = {};
 let ready = false;
-addEventListener('pointerdown', () => { if (ready) return; ready = true; for (const k in files) { snd[k] = new Audio(`assets/sounds/${files[k]}.wav`); snd[k].volume = .6 } }, { once: true, capture: true });
+addEventListener('pointerdown', () => { if (ready) return; ready = true; for (const k in files) { snd[k] = new Audio(`${base}assets/sounds/${files[k]}.wav`); snd[k].volume = .6 } }, { once: true, capture: true });
 const play = window.playSound = k => { if (ready && snd[k]) { snd[k].currentTime = 0; snd[k].play().catch(() => {}) } };
 document.addEventListener('click', e => { const b = e.target.closest('.btn,a'); if (b) play(b.matches('#theme-toggle,.theme-c') || /\.html$/.test(b.getAttribute('href') || '') ? 'folder' : 'click') });
 if (matchMedia('(hover:hover)').matches) document.querySelectorAll('.card,.header-logo').forEach(c => c.addEventListener('mouseenter', () => play('hover')));

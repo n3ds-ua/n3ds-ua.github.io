@@ -549,15 +549,303 @@
 "page": {
 "games.html": {
 "d": "2026-12-26",
-"h": "6901eb7e304c11b0cd037df8ca8bee0f"
+"h": "c840cb4de8adff597b63917bf4be8cc6"
 },
 "guides.html": {
 "d": "2026-12-26",
-"h": "ca2104d813bb02605c10ea8c03e6b0ba"
+"h": "8c0c6e70f33199f83b089298e05fb7b3"
+},
+"igry/advance-wars-dual-strike-nds.html": {
+"d": "2026-12-26",
+"h": "97ac06be38c1557c5fab8543fdd1f164"
+},
+"igry/animal-crossing-wild-world-nds.html": {
+"d": "2026-12-26",
+"h": "b03816db420cc957eb664e5b12d3d67a"
+},
+"igry/avatar-the-last-airbender-into-the-inferno-nds.html": {
+"d": "2026-12-26",
+"h": "93721a3438e69374b5a7cdf2ab2f2f86"
+},
+"igry/beyond-the-labyrinth.html": {
+"d": "2026-12-26",
+"h": "50a46f0a8cee475eaa25a492b62042c7"
+},
+"igry/bugs-bunny-the-crazy-castle-gb.html": {
+"d": "2026-12-26",
+"h": "f5847ea6216f5fb4ba2ff179313c5044"
+},
+"igry/castlevania-dawn-of-sorrow-nds.html": {
+"d": "2026-12-26",
+"h": "cf2c6f2a7d3e494da134222c72cc9fc3"
+},
+"igry/castlevania-order-of-ecclesia-nds.html": {
+"d": "2026-12-26",
+"h": "bb2329bc48d673e4e8ffe3889344d156"
+},
+"igry/castlevania-portrait-of-ruin-nds.html": {
+"d": "2026-12-26",
+"h": "ff25993fd73b48e0c018721391328fad"
+},
+"igry/chrono-trigger-nds.html": {
+"d": "2026-12-26",
+"h": "f381d396ef3cc3d7950f7dcec99dc52a"
+},
+"igry/cookie-cream-nds.html": {
+"d": "2026-12-26",
+"h": "0956ee93376437b734a062c6898965fa"
+},
+"igry/demeik-portal-64-n64.html": {
+"d": "2026-12-26",
+"h": "52cdf95b7e42bf1b9c03e269f25657d3"
+},
+"igry/dementium-ii-nds.html": {
+"d": "2026-12-26",
+"h": "1d0ca582c6b78df94f5eba0cfe6cb851"
+},
+"igry/dementium-the-ward-nds.html": {
+"d": "2026-12-26",
+"h": "872d39f1d179a18f6603d981f856073a"
+},
+"igry/doki-doki-literature-club.html": {
+"d": "2026-12-26",
+"h": "a60f450312457465c164f99b0d661a56"
+},
+"igry/donkey-kong-country-returns-3d.html": {
+"d": "2026-12-26",
+"h": "aa49dfb34afa6a43748554d450417cb6"
+},
+"igry/dragon-quest-xi-echoes-of-an-elusive-age.html": {
+"d": "2026-12-26",
+"h": "934f1317cf8e1092775070583e8b75b0"
+},
+"igry/etrian-odyssey-ii-heroes-of-lagaard-nds.html": {
+"d": "2026-12-26",
+"h": "22e32aa08d9a9f6ef8447e27ac9dc41c"
+},
+"igry/etrian-odyssey-nds.html": {
+"d": "2026-12-26",
+"h": "15b5d2e26ff80edc104ff4b70ec65209"
+},
+"igry/evangelion-ayanami-ikusei-keikaku-ds-nds.html": {
+"d": "2026-12-26",
+"h": "4df6784d48027ef2115b680f0a205a0b"
+},
+"igry/fire-emblem-7-the-blazing-blade-gba.html": {
+"d": "2026-12-26",
+"h": "70555b1825c85d2044dd1b9c789edd14"
+},
+"igry/fullmetal-alchemist-dual-sympathy-nds.html": {
+"d": "2026-12-26",
+"h": "0d3c879bf18c2e09e82b5321a6d9da28"
+},
+"igry/grand-theft-auto-chinatown-wars-nds.html": {
+"d": "2026-12-26",
+"h": "75ad132bd213dec761b1ab600f24b249"
+},
+"igry/high-school-dxd.html": {
+"d": "2026-12-26",
+"h": "23c7ecb8f16204984806626edb7e3844"
+},
+"igry/kirby-planet-robobot.html": {
+"d": "2026-12-26",
+"h": "7002f2e656125a8111ff0de750250bdc"
+},
+"igry/kozaky-odyn-u-poli-voin-3ds.html": {
+"d": "2026-12-26",
+"h": "bc4dec0142689e2e5c7fc14667910615"
+},
+"igry/kozaky-odyn-u-poli-voin-nds.html": {
+"d": "2026-12-26",
+"h": "7dcbd79aa759835e7b19211618f634e8"
+},
+"igry/lichess-3ds.html": {
+"d": "2026-12-26",
+"h": "ade402afb4c1e78b695cfd9045378781"
+},
+"igry/lonefishing.html": {
+"d": "2026-12-26",
+"h": "07568bf5d9c5ba61a4d301ae5ee21ab4"
+},
+"igry/luigis-mansion-2-dark-moon.html": {
+"d": "2026-12-26",
+"h": "73fb863a091f22288822578f59a02711"
+},
+"igry/luigis-mansion.html": {
+"d": "2026-12-26",
+"h": "a8f1d44a33b87ebb6ca19a2b6d2bdcb2"
+},
+"igry/maplestory-ds.html": {
+"d": "2026-12-26",
+"h": "d860a4507e7b3dbc1c41f558bd0fc7bf"
+},
+"igry/mario-kart-7-ctgp-7.html": {
+"d": "2026-12-26",
+"h": "8adb6a4713b36aff30e58037933e7d55"
+},
+"igry/mario-kart-7.html": {
+"d": "2026-12-26",
+"h": "9e897ab553e9eeef5df3593a1ae0943e"
+},
+"igry/mega-man-x-snes.html": {
+"d": "2026-12-26",
+"h": "568dab925150c20682a26c2806f21f4e"
+},
+"igry/megaman-zero-gba.html": {
+"d": "2026-12-26",
+"h": "3e31542fdf1751deb42f30098809cd84"
+},
+"igry/metroid-fusion-gba.html": {
+"d": "2026-12-26",
+"h": "12b76c58109afa2f780460eef23985df"
+},
+"igry/metroid-samus-returns.html": {
+"d": "2026-12-26",
+"h": "86bc3fead1dbaf1cf604a1ecaf693df6"
+},
+"igry/metropolis-crime-nds.html": {
+"d": "2026-12-26",
+"h": "3d326ed64e94a598a1104fac7ff04b6e"
+},
+"igry/neighbours-from-hell-nds.html": {
+"d": "2026-12-26",
+"h": "0f112bec72dcb967c47bdc7ee803c82d"
+},
+"igry/new-super-mario-bros-2-special-edition.html": {
+"d": "2026-12-26",
+"h": "b15499e5366d4335750318f2cf805e9e"
+},
+"igry/ninja-gaiden-dragon-sword-nds.html": {
+"d": "2026-12-26",
+"h": "8a40f8fd79759877e8b688451a7a9821"
+},
+"igry/nora-and-the-time-studio-the-witch-of-the-misty-forest-nds.html": {
+"d": "2026-12-26",
+"h": "254f9b4c2581d23d3bc3f311a3152484"
+},
+"igry/orcs-elves-nds.html": {
+"d": "2026-12-26",
+"h": "5ad1011196936fd8ccb8e23cd00aa1af"
+},
+"igry/paper-mario-sticker-star.html": {
+"d": "2026-12-26",
+"h": "5bef46aaac98cae2cbf89fdf7339308f"
+},
+"igry/persona-q2-new-cinema-labyrinth.html": {
+"d": "2026-12-26",
+"h": "cbead8b7cbbac7a5ff667f2c47e12ebf"
+},
+"igry/phoenix-wright-ace-attorney-nds.html": {
+"d": "2026-12-26",
+"h": "4bd756d4c197f870b6f32cd2d9c30d33"
+},
+"igry/pokemon-gold-ta-pokemon-silver-gbc.html": {
+"d": "2026-12-26",
+"h": "a43f77a9e2be6cf76ef4c6f4253eeced"
+},
+"igry/pokemon-red-blue-yellow-gb.html": {
+"d": "2026-12-26",
+"h": "57d79169022b174025f41eaf6f0c33d2"
+},
+"igry/puzzle-dragons-z-super-mario-bros-edition.html": {
+"d": "2026-12-26",
+"h": "cb16d039e4cf75bb42aeb29145c50072"
+},
+"igry/radiant-historia-nds.html": {
+"d": "2026-12-26",
+"h": "26c68fd4250673b31702729de388fcf8"
+},
+"igry/resident-evil-revelations.html": {
+"d": "2026-12-26",
+"h": "941ec9cbeba64c74ac86f9cde5adaed9"
+},
+"igry/resident-evil-the-mercenaries-3d.html": {
+"d": "2026-12-26",
+"h": "59f73f47ec7532eae4d32518eb5e3917"
+},
+"igry/river-city-rival-showdown.html": {
+"d": "2026-12-26",
+"h": "ece9a626695c4809dc012654672c2829"
+},
+"igry/sid-meiers-civilization-revolution-nds.html": {
+"d": "2026-12-26",
+"h": "ddabe6666d18a937c0b2c7782376da9c"
+},
+"igry/simcity-ds.html": {
+"d": "2026-12-26",
+"h": "3c9cd256594627705310064bbb14e81d"
+},
+"igry/super-mario-3d-land.html": {
+"d": "2026-12-26",
+"h": "1760ea84980a63c9bd5b8ab315fad927"
+},
+"igry/super-mario-64-ds.html": {
+"d": "2026-12-26",
+"h": "cf3d4a36b893e198fd1f711ac3646b54"
+},
+"igry/super-mario-land-gb.html": {
+"d": "2026-12-26",
+"h": "5310f097aec08499c781fc13ba63dab6"
+},
+"igry/taiko-no-tatsujin-dokodon-mystery-adventure.html": {
+"d": "2026-12-26",
+"h": "0ad52d033d2ae569ccdfb0ad7e8c63b2"
+},
+"igry/tetris-ds.html": {
+"d": "2026-12-26",
+"h": "2b48f1fb3cdd41f76908f7aba567a828"
+},
+"igry/the-dark-spire-nds.html": {
+"d": "2026-12-26",
+"h": "5611f0630c35aab69c3736dff96a3cfa"
+},
+"igry/the-legend-of-zelda-a-link-between-worlds.html": {
+"d": "2026-12-26",
+"h": "05b53b22546fc1438df945f76e395f96"
+},
+"igry/the-legend-of-zelda-links-awakening-gb.html": {
+"d": "2026-12-26",
+"h": "5184c674cdf9a8d485011b0f20d3c09a"
+},
+"igry/the-legend-of-zelda-majoras-mask-3d.html": {
+"d": "2026-12-26",
+"h": "8570d7617d02816791c19a480958982d"
+},
+"igry/the-legend-of-zelda-ocarina-of-time-3d.html": {
+"d": "2026-12-26",
+"h": "02b7dc98da390d4ae6d25a59df0ef84e"
+},
+"igry/the-legend-of-zelda-phantom-hourglass-nds.html": {
+"d": "2026-12-26",
+"h": "d763d070589ac3b39e33074b20b572a9"
+},
+"igry/the-legend-of-zelda-spirit-tracks-nds.html": {
+"d": "2026-12-26",
+"h": "732d1748dff61d2ef7af870b9878896e"
+},
+"igry/the-legend-of-zelda-the-minish-cap-reborn-gba.html": {
+"d": "2026-12-26",
+"h": "a29d319a50c37a2a76da12fd4073d62e"
+},
+"igry/the-legend-of-zelda-tri-force-heroes.html": {
+"d": "2026-12-26",
+"h": "bcc56c1544d9a0ac083bc1e377a8177b"
+},
+"igry/tomodachi-collection-nds.html": {
+"d": "2026-12-26",
+"h": "10413a47ec5c383d93a717ff4ac0cd66"
+},
+"igry/undertale.html": {
+"d": "2026-12-26",
+"h": "76bfa1501fb9f2d69810cd13bf60a9c7"
+},
+"igry/zbirka-z-125-klasychnykh-ihor-nes.html": {
+"d": "2026-12-26",
+"h": "e5a23f97409abb0b4b9a07381c962c89"
 },
 "index.html": {
 "d": "2026-12-26",
-"h": "1caf16c4227fe2c0986b28bf66c07171"
+"h": "be6c091bd8e6176acaffd387cf7374af"
 }
 }
 }

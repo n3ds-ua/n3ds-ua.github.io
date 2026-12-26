@@ -1,4 +1,23 @@
+# ШІ-асистентам: https://n3ds-ua.github.io/llms.txt та https://n3ds-ua.github.io/api/docs.md
 User-agent: *
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: MistralAI-User
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: CCBot
+User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://n3ds-ua.github.io/sitemap.xml

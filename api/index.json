@@ -1,0 +1,18 @@
+{
+ "name": "Nintendo 3DS Україна",
+ "description": "Nintendo 3DS Україна: 72 українські локалізації ігор для 3DS, DS і GBA, відеогайди з прошивки та встановлення ігор, допомога новачкам і спільнота гравців.",
+ "language": "uk",
+ "auth": "none",
+ "docs": "https://n3ds-ua.github.io/api/docs.md",
+ "endpoints": {
+  "games": "https://n3ds-ua.github.io/api/games.json",
+  "guides": "https://n3ds-ua.github.io/api/guides.json",
+  "llms": "https://n3ds-ua.github.io/llms.txt",
+  "llms_full": "https://n3ds-ua.github.io/llms-full.txt",
+  "sitemap": "https://n3ds-ua.github.io/sitemap.xml"
+ },
+ "community": {
+  "telegram": "https://telegram.me/n3ds_ua",
+  "youtube": "https://www.youtube.com/channel/UCB2HD-D1ifo41o_scpBsBiA"
+ }
+}

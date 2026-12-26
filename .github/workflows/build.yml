@@ -32,3 +32,15 @@ jobs:
           git push
           # коміт від Actions сам не перезапускає Pages, тому просимо окремо
           gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || echo "Pages оновиться з наступним комітом"
+      - name: Повідомити пошуковики (IndexNow — Bing та інші)
+        run: |
+          sleep 90
+          python - <<'PY'
+          import json, re, urllib.request
+          urls = re.findall(r'<loc>([^<]+)</loc>', open('sitemap.xml', encoding='utf-8').read())
+          body = json.dumps({'host': 'n3ds-ua.github.io', 'key': '0b5500901fb8fbf48196598a47c9dca8', 'keyLocation': 'https://n3ds-ua.github.io/0b5500901fb8fbf48196598a47c9dca8.txt', 'urlList': urls}).encode()
+          try:
+              r = urllib.request.urlopen(urllib.request.Request('https://api.indexnow.org/indexnow', body, {'Content-Type': 'application/json; charset=utf-8'}), timeout=30)
+              print('IndexNow', r.status, len(urls))
+          except Exception as e: print('::warning::IndexNow:', e)
+          PY
